@@ -1,0 +1,753 @@
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T07:15:54.452Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T07:15:54.462Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T07:15:54.463Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T07:15:54.464Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T07:15:54.576Z"}
+{"jobData":{"scheduleData":{"custom_prompt":"LOl","id":"cca962a9-7132-4515-bf8f-a5f53eb48e0f","image_prompt":null,"include_image":false,"schedule_type":"everyMinute","status":"scheduled","text":null}},"level":"info","message":"Processing scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756968780000","service":"twitter-bot","timestamp":"2025-09-04T07:15:54.747Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T07:15:57.436Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T07:15:57.440Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T07:15:57.442Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T07:15:57.442Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T07:15:57.566Z"}
+{"jobData":{"scheduleData":{"custom_prompt":"LOl","id":"cca962a9-7132-4515-bf8f-a5f53eb48e0f","image_prompt":null,"include_image":false,"schedule_type":"everyMinute","status":"scheduled","text":null}},"level":"info","message":"Processing scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756968840000","service":"twitter-bot","timestamp":"2025-09-04T07:15:57.654Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T07:15:58.308Z"}
+{"length":158,"level":"info","message":"AI tweet generated successfully:","prompt":"LOl...","service":"twitter-bot","timestamp":"2025-09-04T07:15:58.810Z"}
+{"level":"info","message":"Tweet posted successfully:","service":"twitter-bot","text":"Just climbed out of a 5-hour LOL match. My thumbs ...","timestamp":"2025-09-04T07:15:59.831Z","tweetId":"1963501279801659543"}
+{"code":"PGRST204","details":null,"hint":null,"level":"error","message":"Supabase update error: Could not find the 'text' column of 'scheduled_tweets' in the schema cache","service":"twitter-bot","timestamp":"2025-09-04T07:16:00.275Z"}
+{"error":"Could not find the 'text' column of 'scheduled_tweets' in the schema cache","id":"cca962a9-7132-4515-bf8f-a5f53eb48e0f","level":"error","message":"Failed to update scheduled tweet:","service":"twitter-bot","timestamp":"2025-09-04T07:16:00.277Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756968840000 failed:","service":"twitter-bot","timestamp":"2025-09-04T07:16:00.278Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756968840000 failed:","service":"twitter-bot","timestamp":"2025-09-04T07:16:00.288Z"}
+{"jobData":{"scheduleData":{"custom_prompt":"LOl","id":"cca962a9-7132-4515-bf8f-a5f53eb48e0f","image_prompt":null,"include_image":false,"schedule_type":"everyMinute","status":"scheduled","text":null}},"level":"info","message":"Processing scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756968720000","service":"twitter-bot","timestamp":"2025-09-04T07:16:00.306Z"}
+{"length":107,"level":"info","message":"AI tweet generated successfully:","prompt":"LOl...","service":"twitter-bot","timestamp":"2025-09-04T07:16:01.070Z"}
+{"level":"info","message":"Tweet posted successfully:","service":"twitter-bot","text":"My brain after a LOL game: 🤯  Send help (and snac...","timestamp":"2025-09-04T07:16:01.526Z","tweetId":"1963501286806229008"}
+{"code":"PGRST204","details":null,"hint":null,"level":"error","message":"Supabase update error: Could not find the 'text' column of 'scheduled_tweets' in the schema cache","service":"twitter-bot","timestamp":"2025-09-04T07:16:01.714Z"}
+{"error":"Could not find the 'text' column of 'scheduled_tweets' in the schema cache","id":"cca962a9-7132-4515-bf8f-a5f53eb48e0f","level":"error","message":"Failed to update scheduled tweet:","service":"twitter-bot","timestamp":"2025-09-04T07:16:01.714Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756968720000 failed:","service":"twitter-bot","timestamp":"2025-09-04T07:16:01.715Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756968720000 failed:","service":"twitter-bot","timestamp":"2025-09-04T07:16:01.718Z"}
+{"jobData":{"scheduleData":{"custom_prompt":"LOl","id":"cca962a9-7132-4515-bf8f-a5f53eb48e0f","image_prompt":null,"include_image":false,"schedule_type":"everyMinute","status":"scheduled","text":null}},"level":"info","message":"Processing scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756970160000","service":"twitter-bot","timestamp":"2025-09-04T07:16:01.738Z"}
+{"length":97,"level":"info","message":"AI tweet generated successfully:","prompt":"LOl...","service":"twitter-bot","timestamp":"2025-09-04T07:16:02.623Z"}
+{"level":"info","message":"Tweet posted successfully:","service":"twitter-bot","text":"That feeling when you steal Baron and secure the n...","timestamp":"2025-09-04T07:16:03.020Z","tweetId":"1963501293240291808"}
+{"code":"PGRST204","details":null,"hint":null,"level":"error","message":"Supabase update error: Could not find the 'text' column of 'scheduled_tweets' in the schema cache","service":"twitter-bot","timestamp":"2025-09-04T07:16:03.273Z"}
+{"error":"Could not find the 'text' column of 'scheduled_tweets' in the schema cache","id":"cca962a9-7132-4515-bf8f-a5f53eb48e0f","level":"error","message":"Failed to update scheduled tweet:","service":"twitter-bot","timestamp":"2025-09-04T07:16:03.274Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756970160000 failed:","service":"twitter-bot","timestamp":"2025-09-04T07:16:03.275Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756970160000 failed:","service":"twitter-bot","timestamp":"2025-09-04T07:16:03.277Z"}
+{"jobData":{"scheduleData":{"custom_prompt":"LOl","id":"cca962a9-7132-4515-bf8f-a5f53eb48e0f","image_prompt":null,"include_image":false,"schedule_type":"everyMinute","status":"scheduled","text":null}},"level":"info","message":"Processing scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756968840000","service":"twitter-bot","timestamp":"2025-09-04T07:16:05.309Z"}
+{"length":126,"level":"info","message":"AI tweet generated successfully:","prompt":"LOl...","service":"twitter-bot","timestamp":"2025-09-04T07:16:07.503Z"}
+{"level":"info","message":"Tweet posted successfully:","service":"twitter-bot","text":"GG!  That clutch Pentakill secured the win! 🤩 Wha...","timestamp":"2025-09-04T07:16:07.922Z","tweetId":"1963501313750397418"}
+{"code":"PGRST204","details":null,"hint":null,"level":"error","message":"Supabase update error: Could not find the 'text' column of 'scheduled_tweets' in the schema cache","service":"twitter-bot","timestamp":"2025-09-04T07:16:08.430Z"}
+{"error":"Could not find the 'text' column of 'scheduled_tweets' in the schema cache","id":"cca962a9-7132-4515-bf8f-a5f53eb48e0f","level":"error","message":"Failed to update scheduled tweet:","service":"twitter-bot","timestamp":"2025-09-04T07:16:08.431Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756968840000 failed:","service":"twitter-bot","timestamp":"2025-09-04T07:16:08.432Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756968840000 failed:","service":"twitter-bot","timestamp":"2025-09-04T07:16:08.440Z"}
+{"jobData":{"scheduleData":{"custom_prompt":"LOl","id":"cca962a9-7132-4515-bf8f-a5f53eb48e0f","image_prompt":null,"include_image":false,"schedule_type":"everyMinute","status":"scheduled","text":null}},"level":"info","message":"Processing scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756970160000","service":"twitter-bot","timestamp":"2025-09-04T07:16:08.459Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":13,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T07:16:08.978Z"}
+{"length":107,"level":"info","message":"AI tweet generated successfully:","prompt":"LOl...","service":"twitter-bot","timestamp":"2025-09-04T07:16:09.440Z"}
+{"level":"info","message":"Tweet posted successfully:","service":"twitter-bot","text":"Ranked anxiety is REAL 😅  Anyone else feel the pr...","timestamp":"2025-09-04T07:16:10.718Z","tweetId":"1963501321853833265"}
+{"code":"PGRST204","details":null,"hint":null,"level":"error","message":"Supabase update error: Could not find the 'text' column of 'scheduled_tweets' in the schema cache","service":"twitter-bot","timestamp":"2025-09-04T07:16:10.989Z"}
+{"error":"Could not find the 'text' column of 'scheduled_tweets' in the schema cache","id":"cca962a9-7132-4515-bf8f-a5f53eb48e0f","level":"error","message":"Failed to update scheduled tweet:","service":"twitter-bot","timestamp":"2025-09-04T07:16:10.990Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756970160000 failed:","service":"twitter-bot","timestamp":"2025-09-04T07:16:10.991Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756970160000 failed:","service":"twitter-bot","timestamp":"2025-09-04T07:16:10.994Z"}
+{"jobData":{"scheduleData":{"custom_prompt":"LOl","id":"cca962a9-7132-4515-bf8f-a5f53eb48e0f","image_prompt":null,"include_image":false,"schedule_type":"everyMinute","status":"scheduled","text":null}},"level":"info","message":"Processing scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756968840000","service":"twitter-bot","timestamp":"2025-09-04T07:16:23.445Z"}
+{"length":134,"level":"info","message":"AI tweet generated successfully:","prompt":"LOl...","service":"twitter-bot","timestamp":"2025-09-04T07:16:24.427Z"}
+{"level":"info","message":"Tweet posted successfully:","service":"twitter-bot","text":"Dodged a skillshot so hard, I think I broke the sp...","timestamp":"2025-09-04T07:16:24.859Z","tweetId":"1963501384990691444"}
+{"code":"PGRST204","details":null,"hint":null,"level":"error","message":"Supabase update error: Could not find the 'text' column of 'scheduled_tweets' in the schema cache","service":"twitter-bot","timestamp":"2025-09-04T07:16:25.222Z"}
+{"error":"Could not find the 'text' column of 'scheduled_tweets' in the schema cache","id":"cca962a9-7132-4515-bf8f-a5f53eb48e0f","level":"error","message":"Failed to update scheduled tweet:","service":"twitter-bot","timestamp":"2025-09-04T07:16:25.223Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756968840000 failed:","service":"twitter-bot","timestamp":"2025-09-04T07:16:25.223Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756968840000 failed:","service":"twitter-bot","timestamp":"2025-09-04T07:16:25.226Z"}
+{"jobData":{"scheduleData":{"custom_prompt":"LOl","id":"cca962a9-7132-4515-bf8f-a5f53eb48e0f","image_prompt":null,"include_image":false,"schedule_type":"everyMinute","status":"scheduled","text":null}},"level":"info","message":"Processing scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756970160000","service":"twitter-bot","timestamp":"2025-09-04T07:16:26.017Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully...","service":"twitter-bot","timestamp":"2025-09-04T07:16:26.519Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T07:16:55.413Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T07:16:55.416Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T07:16:55.417Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T07:16:55.418Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T07:16:55.537Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T07:16:55.962Z"}
+{"level":"error","message":"Failed to create scheduled tweet:","service":"twitter-bot","timestamp":"2025-09-04T07:17:30.362Z"}
+{"level":"error","message":"Tweet scheduling failed:","service":"twitter-bot","timestamp":"2025-09-04T07:17:30.364Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully...","service":"twitter-bot","timestamp":"2025-09-04T07:21:20.160Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T07:21:42.648Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T07:21:42.650Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T07:21:42.651Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T07:21:42.652Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T07:21:42.818Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T07:21:43.504Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T07:21:54.192Z"}
+{"level":"info","message":"Scheduled tweet created:","service":"twitter-bot","timestamp":"2025-09-04T07:22:26.414Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T07:25:01.432Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T07:25:01.435Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T07:25:01.437Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T07:25:01.437Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T07:25:01.624Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T07:25:02.568Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T07:25:09.946Z"}
+{"level":"info","message":"Added tweet job to queue: 1","service":"twitter-bot","timestamp":"2025-09-04T07:25:17.214Z"}
+{"imageFile":null,"level":"info","message":"Processing immediate tweet job: 1","service":"twitter-bot","text":"Hi","timestamp":"2025-09-04T07:25:17.225Z"}
+{"level":"info","message":"Tweet posted successfully:","service":"twitter-bot","text":"Hi...","timestamp":"2025-09-04T07:25:17.795Z","tweetId":"1963503620164571343"}
+{"level":"info","message":"Tweet history saved:","service":"twitter-bot","timestamp":"2025-09-04T07:25:18.356Z"}
+{"level":"info","message":"Tweet posted successfully: 1963503620164571343","service":"twitter-bot","timestamp":"2025-09-04T07:25:18.357Z"}
+{"level":"info","message":"Tweet job 1 completed:","service":"twitter-bot","success":true,"timestamp":"2025-09-04T07:25:18.362Z","tweetId":"1963503620164571343"}
+{"level":"info","message":"Scheduled tweet created:","service":"twitter-bot","timestamp":"2025-09-04T07:25:42.919Z"}
+{"level":"info","message":"Added scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756970760000 with cron: */1 * * * *","service":"twitter-bot","timestamp":"2025-09-04T07:25:43.164Z"}
+{"level":"info","message":"Tweet scheduled successfully:","service":"twitter-bot","timestamp":"2025-09-04T07:25:43.165Z"}
+{"jobData":{"scheduleData":{"custom_prompt":"30 challenges about web3","id":"32cdc40d-5391-464d-bf41-56e4313fd15b","image_prompt":null,"include_image":false,"schedule_type":"everyMinute","status":"scheduled","text":null}},"level":"info","message":"Processing scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756970760000","service":"twitter-bot","timestamp":"2025-09-04T07:26:00.027Z"}
+{"length":159,"level":"info","message":"AI tweet generated successfully:","prompt":"30 challenges about web3...","service":"twitter-bot","timestamp":"2025-09-04T07:26:00.951Z"}
+{"level":"info","message":"Tweet posted successfully:","service":"twitter-bot","text":"Level up your Web3 game! 🚀  30 challenges to mast...","timestamp":"2025-09-04T07:26:01.399Z","tweetId":"1963503803044704714"}
+{"level":"info","message":"Scheduled tweet updated successfully:","service":"twitter-bot","timestamp":"2025-09-04T07:26:01.732Z"}
+{"level":"info","message":"Tweet history saved:","service":"twitter-bot","timestamp":"2025-09-04T07:26:01.977Z"}
+{"level":"info","message":"Scheduled tweet posted successfully: 1963503803044704714","service":"twitter-bot","timestamp":"2025-09-04T07:26:01.977Z"}
+{"level":"info","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756970760000 completed:","service":"twitter-bot","success":true,"timestamp":"2025-09-04T07:26:01.979Z","tweetId":"1963503803044704714"}
+{"level":"info","message":"SIGINT received, shutting down gracefully...","service":"twitter-bot","timestamp":"2025-09-04T07:26:08.351Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T09:14:36.547Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T09:14:36.549Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T09:14:36.551Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T09:14:36.551Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:14:36.697Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:14:36.833Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:14:37.065Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:14:37.453Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T09:14:37.465Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:14:37.950Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:14:38.927Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:14:40.610Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:14:42.734Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:14:44.812Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:14:46.950Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:14:49.020Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:14:51.184Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T09:14:53.217Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T09:15:00.240Z"}
+{"level":"error","message":"AI tweet generation failed:","service":"twitter-bot","timestamp":"2025-09-04T09:15:48.414Z"}
+{"length":144,"level":"info","message":"AI tweet generated successfully:","prompt":"Web3 News for learning...","service":"twitter-bot","timestamp":"2025-09-04T09:16:00.073Z"}
+{"level":"info","message":"Added tweet job to queue: 1","service":"twitter-bot","timestamp":"2025-09-04T09:16:06.450Z"}
+{"imageFile":null,"level":"info","message":"Processing immediate tweet job: 1","service":"twitter-bot","text":"Level up your Web3 knowledge!  New resources & insights dropping weekly.  Stay ahead of the curve. Learn more: [link] #Web3 #BlockchainEducation","timestamp":"2025-09-04T09:16:06.457Z"}
+{"level":"info","message":"Tweet posted successfully:","service":"twitter-bot","text":"Level up your Web3 knowledge!  New resources & ins...","timestamp":"2025-09-04T09:16:07.000Z","tweetId":"1963531508498760119"}
+{"level":"info","message":"Tweet history saved:","service":"twitter-bot","timestamp":"2025-09-04T09:16:07.457Z"}
+{"level":"info","message":"Tweet posted successfully: 1963531508498760119","service":"twitter-bot","timestamp":"2025-09-04T09:16:07.458Z"}
+{"level":"info","message":"Tweet job 1 completed:","service":"twitter-bot","success":true,"timestamp":"2025-09-04T09:16:07.462Z","tweetId":"1963531508498760119"}
+{"level":"info","message":"Scheduled tweet created:","service":"twitter-bot","timestamp":"2025-09-04T09:17:11.938Z"}
+{"level":"info","message":"Added scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756977480000 with cron: */1 * * * *","service":"twitter-bot","timestamp":"2025-09-04T09:17:12.152Z"}
+{"level":"info","message":"Tweet scheduled successfully:","service":"twitter-bot","timestamp":"2025-09-04T09:17:12.153Z"}
+{"jobData":{"scheduleData":{"custom_prompt":"30 days challenge web3 start with day one keep track of previous tweet","id":"8e39dd11-c8fb-4454-90a3-ab616c591e2f","image_prompt":null,"include_image":false,"schedule_type":"everyMinute","status":"scheduled","text":null}},"level":"info","message":"Processing scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756977480000","service":"twitter-bot","timestamp":"2025-09-04T09:18:00.023Z"}
+{"length":128,"level":"info","message":"AI tweet generated successfully:","prompt":"30 days challenge web3 start with day one keep tra...","service":"twitter-bot","timestamp":"2025-09-04T09:18:01.239Z"}
+{"level":"info","message":"Tweet posted successfully:","service":"twitter-bot","text":"Day 1/30 of my Web3 challenge! 🚀  Let's learn & b...","timestamp":"2025-09-04T09:18:01.708Z","tweetId":"1963531989740617740"}
+{"level":"info","message":"Scheduled tweet updated successfully:","service":"twitter-bot","timestamp":"2025-09-04T09:18:02.313Z"}
+{"level":"info","message":"Tweet history saved:","service":"twitter-bot","timestamp":"2025-09-04T09:18:02.578Z"}
+{"level":"info","message":"Scheduled tweet posted successfully: 1963531989740617740","service":"twitter-bot","timestamp":"2025-09-04T09:18:02.579Z"}
+{"level":"info","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756977480000 completed:","service":"twitter-bot","success":true,"timestamp":"2025-09-04T09:18:02.582Z","tweetId":"1963531989740617740"}
+{"jobData":{"scheduleData":{"custom_prompt":"30 days challenge web3 start with day one keep track of previous tweet","id":"8e39dd11-c8fb-4454-90a3-ab616c591e2f","image_prompt":null,"include_image":false,"schedule_type":"everyMinute","status":"scheduled","text":null}},"level":"info","message":"Processing scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756977540000","service":"twitter-bot","timestamp":"2025-09-04T09:19:00.015Z"}
+{"length":149,"level":"info","message":"AI tweet generated successfully:","prompt":"30 days challenge web3 start with day one keep tra...","service":"twitter-bot","timestamp":"2025-09-04T09:19:01.176Z"}
+{"level":"info","message":"Tweet posted successfully:","service":"twitter-bot","text":"Day 2/30: Web3 journey continues!  Yesterday's NFT...","timestamp":"2025-09-04T09:19:01.811Z","tweetId":"1963532241675718701"}
+{"level":"info","message":"Scheduled tweet updated successfully:","service":"twitter-bot","timestamp":"2025-09-04T09:19:03.044Z"}
+{"level":"info","message":"Tweet history saved:","service":"twitter-bot","timestamp":"2025-09-04T09:19:03.404Z"}
+{"level":"info","message":"Scheduled tweet posted successfully: 1963532241675718701","service":"twitter-bot","timestamp":"2025-09-04T09:19:03.405Z"}
+{"level":"info","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756977540000 completed:","service":"twitter-bot","success":true,"timestamp":"2025-09-04T09:19:03.407Z","tweetId":"1963532241675718701"}
+{"jobData":{"scheduleData":{"custom_prompt":"30 days challenge web3 start with day one keep track of previous tweet","id":"8e39dd11-c8fb-4454-90a3-ab616c591e2f","image_prompt":null,"include_image":false,"schedule_type":"everyMinute","status":"scheduled","text":null}},"level":"info","message":"Processing scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756977600000","service":"twitter-bot","timestamp":"2025-09-04T09:20:00.019Z"}
+{"length":143,"level":"info","message":"AI tweet generated successfully:","prompt":"30 days challenge web3 start with day one keep tra...","service":"twitter-bot","timestamp":"2025-09-04T09:20:01.089Z"}
+{"level":"info","message":"Tweet posted successfully:","service":"twitter-bot","text":"Day 3/30:  Web3 deep dive! 🤿 Yesterday's DeFi les...","timestamp":"2025-09-04T09:20:01.958Z","tweetId":"1963532493510119629"}
+{"level":"info","message":"Scheduled tweet updated successfully:","service":"twitter-bot","timestamp":"2025-09-04T09:20:02.814Z"}
+{"level":"info","message":"Tweet history saved:","service":"twitter-bot","timestamp":"2025-09-04T09:20:03.092Z"}
+{"level":"info","message":"Scheduled tweet posted successfully: 1963532493510119629","service":"twitter-bot","timestamp":"2025-09-04T09:20:03.093Z"}
+{"level":"info","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756977600000 completed:","service":"twitter-bot","success":true,"timestamp":"2025-09-04T09:20:03.095Z","tweetId":"1963532493510119629"}
+{"jobData":{"scheduleData":{"custom_prompt":"30 days challenge web3 start with day one keep track of previous tweet","id":"8e39dd11-c8fb-4454-90a3-ab616c591e2f","image_prompt":null,"include_image":false,"schedule_type":"everyMinute","status":"scheduled","text":null}},"level":"info","message":"Processing scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756977660000","service":"twitter-bot","timestamp":"2025-09-04T09:21:00.016Z"}
+{"length":123,"level":"info","message":"AI tweet generated successfully:","prompt":"30 days challenge web3 start with day one keep tra...","service":"twitter-bot","timestamp":"2025-09-04T09:21:01.375Z"}
+{"level":"info","message":"Tweet posted successfully:","service":"twitter-bot","text":"Day 4/30:  Web3 challenge continues! 💪 Yesterday'...","timestamp":"2025-09-04T09:21:01.871Z","tweetId":"1963532745420021963"}
+{"code":"PGRST116","details":"The result contains 0 rows","hint":null,"level":"error","message":"Supabase update error: Cannot coerce the result to a single JSON object","service":"twitter-bot","timestamp":"2025-09-04T09:21:02.235Z"}
+{"error":"Cannot coerce the result to a single JSON object","id":"8e39dd11-c8fb-4454-90a3-ab616c591e2f","level":"error","message":"Failed to update scheduled tweet:","service":"twitter-bot","timestamp":"2025-09-04T09:21:02.236Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756977660000 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:21:02.237Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756977660000 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:21:02.244Z"}
+{"jobData":{"scheduleData":{"custom_prompt":"30 days challenge web3 start with day one keep track of previous tweet","id":"8e39dd11-c8fb-4454-90a3-ab616c591e2f","image_prompt":null,"include_image":false,"schedule_type":"everyMinute","status":"scheduled","text":null}},"level":"info","message":"Processing scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756977660000","service":"twitter-bot","timestamp":"2025-09-04T09:21:07.256Z"}
+{"length":152,"level":"info","message":"AI tweet generated successfully:","prompt":"30 days challenge web3 start with day one keep tra...","service":"twitter-bot","timestamp":"2025-09-04T09:21:08.396Z"}
+{"level":"info","message":"Tweet posted successfully:","service":"twitter-bot","text":"Day 5/30: Web3 Challenge!  Yesterday's DAO deep di...","timestamp":"2025-09-04T09:21:08.906Z","tweetId":"1963532774792634406"}
+{"code":"PGRST116","details":"The result contains 0 rows","hint":null,"level":"error","message":"Supabase update error: Cannot coerce the result to a single JSON object","service":"twitter-bot","timestamp":"2025-09-04T09:21:09.323Z"}
+{"error":"Cannot coerce the result to a single JSON object","id":"8e39dd11-c8fb-4454-90a3-ab616c591e2f","level":"error","message":"Failed to update scheduled tweet:","service":"twitter-bot","timestamp":"2025-09-04T09:21:09.324Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756977660000 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:21:09.325Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756977660000 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:21:09.328Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully...","service":"twitter-bot","timestamp":"2025-09-04T09:21:18.689Z"}
+{"level":"info","message":"Shutting down tweet processor...","service":"twitter-bot","timestamp":"2025-09-04T09:21:18.690Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T09:40:33.712Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T09:40:33.715Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T09:40:33.716Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T09:40:33.717Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T09:40:33.865Z"}
+{"jobData":{"scheduleData":{"custom_prompt":"30 days challenge web3 start with day one keep track of previous tweet","id":"8e39dd11-c8fb-4454-90a3-ab616c591e2f","image_prompt":null,"include_image":false,"schedule_type":"everyMinute","status":"scheduled","text":null}},"level":"info","message":"Processing scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756977660000","service":"twitter-bot","timestamp":"2025-09-04T09:40:33.942Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T09:40:34.916Z"}
+{"length":133,"level":"info","message":"AI tweet generated successfully:","prompt":"30 days challenge web3 start with day one keep tra...","service":"twitter-bot","timestamp":"2025-09-04T09:40:34.996Z"}
+{"level":"info","message":"Tweet posted successfully:","service":"twitter-bot","text":"Day 1/30 of my Web3 journey! 🚀  Let's goooo!  Wha...","timestamp":"2025-09-04T09:40:35.672Z","tweetId":"1963537668387815599"}
+{"code":"PGRST116","details":"The result contains 0 rows","hint":null,"level":"error","message":"Supabase update error: Cannot coerce the result to a single JSON object","service":"twitter-bot","timestamp":"2025-09-04T09:40:36.085Z"}
+{"error":"Cannot coerce the result to a single JSON object","id":"8e39dd11-c8fb-4454-90a3-ab616c591e2f","level":"error","message":"Failed to update scheduled tweet:","service":"twitter-bot","timestamp":"2025-09-04T09:40:36.086Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756977660000 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:40:36.086Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756977660000 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:40:36.093Z"}
+{"jobData":{"scheduleData":{"custom_prompt":"30 days challenge web3 start with day one keep track of previous tweet","id":"8e39dd11-c8fb-4454-90a3-ab616c591e2f","image_prompt":null,"include_image":false,"schedule_type":"everyMinute","status":"scheduled","text":null}},"level":"info","message":"Processing scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756977720000","service":"twitter-bot","timestamp":"2025-09-04T09:40:36.100Z"}
+{"length":139,"level":"info","message":"AI tweet generated successfully:","prompt":"30 days challenge web3 start with day one keep tra...","service":"twitter-bot","timestamp":"2025-09-04T09:40:36.984Z"}
+{"level":"info","message":"Tweet posted successfully:","service":"twitter-bot","text":"Level up your Web3 game! 🕹️ Day 2/30:  Today's fo...","timestamp":"2025-09-04T09:40:37.397Z","tweetId":"1963537675715318108"}
+{"code":"PGRST116","details":"The result contains 0 rows","hint":null,"level":"error","message":"Supabase update error: Cannot coerce the result to a single JSON object","service":"twitter-bot","timestamp":"2025-09-04T09:40:37.607Z"}
+{"error":"Cannot coerce the result to a single JSON object","id":"8e39dd11-c8fb-4454-90a3-ab616c591e2f","level":"error","message":"Failed to update scheduled tweet:","service":"twitter-bot","timestamp":"2025-09-04T09:40:37.608Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756977720000 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:40:37.609Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756977720000 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:40:37.614Z"}
+{"jobData":{"scheduleData":{"custom_prompt":"30 days challenge web3 start with day one keep track of previous tweet","id":"8e39dd11-c8fb-4454-90a3-ab616c591e2f","image_prompt":null,"include_image":false,"schedule_type":"everyMinute","status":"scheduled","text":null}},"level":"info","message":"Processing scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756977720000","service":"twitter-bot","timestamp":"2025-09-04T09:40:42.631Z"}
+{"length":130,"level":"info","message":"AI tweet generated successfully:","prompt":"30 days challenge web3 start with day one keep tra...","service":"twitter-bot","timestamp":"2025-09-04T09:40:43.526Z"}
+{"level":"info","message":"Tweet posted successfully:","service":"twitter-bot","text":"Day 1/30: Web3 challenge launched!  First task:  N...","timestamp":"2025-09-04T09:40:44.100Z","tweetId":"1963537703712297070"}
+{"code":"PGRST116","details":"The result contains 0 rows","hint":null,"level":"error","message":"Supabase update error: Cannot coerce the result to a single JSON object","service":"twitter-bot","timestamp":"2025-09-04T09:40:44.500Z"}
+{"error":"Cannot coerce the result to a single JSON object","id":"8e39dd11-c8fb-4454-90a3-ab616c591e2f","level":"error","message":"Failed to update scheduled tweet:","service":"twitter-bot","timestamp":"2025-09-04T09:40:44.501Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756977720000 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:40:44.503Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756977720000 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:40:44.507Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully...","service":"twitter-bot","timestamp":"2025-09-04T09:40:44.597Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T09:41:11.189Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T09:41:11.193Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T09:41:11.194Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T09:41:11.195Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T09:41:11.340Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T09:41:12.393Z"}
+{"length":188,"level":"info","message":"AI tweet generated successfully:","prompt":"tweet about AI ML...","service":"twitter-bot","timestamp":"2025-09-04T09:42:05.360Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T09:42:11.959Z"}
+{"level":"info","message":"Added tweet job to queue: 1","service":"twitter-bot","timestamp":"2025-09-04T09:42:11.978Z"}
+{"imageFile":null,"level":"info","message":"Processing immediate tweet job: 1","service":"twitter-bot","text":"AI & ML:  Not just buzzwords!  They're transforming how we diagnose diseases, personalize education, & even predict weather.  The future is intelligent, and it's here. #AI #MachineLearning","timestamp":"2025-09-04T09:42:12.026Z"}
+{"level":"error","message":"Failed to post tweet:","service":"twitter-bot","timestamp":"2025-09-04T09:42:12.459Z"}
+{"code":429,"keys":["error","type","code","headers","rateLimit","data"],"level":"error","message":"Error details: Request failed with code 429","service":"twitter-bot","timestamp":"2025-09-04T09:42:12.460Z","type":"object"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T09:42:12.465Z"}
+{"level":"error","message":"Tweet job 1 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:42:12.466Z"}
+{"level":"info","message":"Skipping database save for configuration error:","service":"twitter-bot","timestamp":"2025-09-04T09:42:12.467Z"}
+{"level":"error","message":"Tweet job 1 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:42:12.488Z"}
+{"imageFile":null,"level":"info","message":"Processing immediate tweet job: 1","service":"twitter-bot","text":"AI & ML:  Not just buzzwords!  They're transforming how we diagnose diseases, personalize education, & even predict weather.  The future is intelligent, and it's here. #AI #MachineLearning","timestamp":"2025-09-04T09:42:14.489Z"}
+{"level":"error","message":"Failed to post tweet:","service":"twitter-bot","timestamp":"2025-09-04T09:42:14.855Z"}
+{"code":429,"keys":["error","type","code","headers","rateLimit","data"],"level":"error","message":"Error details: Request failed with code 429","service":"twitter-bot","timestamp":"2025-09-04T09:42:14.856Z","type":"object"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T09:42:14.860Z"}
+{"level":"error","message":"Tweet job 1 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:42:14.861Z"}
+{"level":"info","message":"Skipping database save for configuration error:","service":"twitter-bot","timestamp":"2025-09-04T09:42:14.863Z"}
+{"level":"error","message":"Tweet job 1 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:42:14.866Z"}
+{"imageFile":null,"level":"info","message":"Processing immediate tweet job: 1","service":"twitter-bot","text":"AI & ML:  Not just buzzwords!  They're transforming how we diagnose diseases, personalize education, & even predict weather.  The future is intelligent, and it's here. #AI #MachineLearning","timestamp":"2025-09-04T09:42:20.872Z"}
+{"level":"error","message":"Failed to post tweet:","service":"twitter-bot","timestamp":"2025-09-04T09:42:21.324Z"}
+{"code":429,"keys":["error","type","code","headers","rateLimit","data"],"level":"error","message":"Error details: Request failed with code 429","service":"twitter-bot","timestamp":"2025-09-04T09:42:21.325Z","type":"object"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T09:42:21.329Z"}
+{"level":"error","message":"Tweet job 1 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:42:21.330Z"}
+{"level":"info","message":"Skipping database save for configuration error:","service":"twitter-bot","timestamp":"2025-09-04T09:42:21.331Z"}
+{"level":"error","message":"Tweet job 1 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:42:21.335Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully...","service":"twitter-bot","timestamp":"2025-09-04T09:42:36.758Z"}
+{"level":"info","message":"Shutting down tweet processor...","service":"twitter-bot","timestamp":"2025-09-04T09:42:36.759Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T09:44:22.617Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T09:44:22.620Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T09:44:22.622Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T09:44:22.622Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T09:44:22.699Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T09:44:23.305Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T09:44:34.107Z"}
+{"length":128,"level":"info","message":"AI tweet generated successfully:","prompt":"Tweet about AI ML...","service":"twitter-bot","timestamp":"2025-09-04T09:44:42.756Z"}
+{"level":"info","message":"Added tweet job to queue: 2","service":"twitter-bot","timestamp":"2025-09-04T09:44:45.535Z"}
+{"imageFile":null,"level":"info","message":"Processing immediate tweet job: 2","service":"twitter-bot","text":"AI & ML:  Building the future, one algorithm at a time! 🚀🤖  What mind-blowing applications are YOU most excited about? #AI #ML","timestamp":"2025-09-04T09:44:45.546Z"}
+{"level":"error","message":"Failed to post tweet:","service":"twitter-bot","timestamp":"2025-09-04T09:44:45.982Z"}
+{"code":429,"keys":["error","type","code","headers","rateLimit","data"],"level":"error","message":"Error details: Request failed with code 429","service":"twitter-bot","timestamp":"2025-09-04T09:44:45.983Z","type":"object"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T09:44:45.986Z"}
+{"level":"error","message":"Tweet job 2 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:44:45.987Z"}
+{"level":"info","message":"Skipping database save for configuration error:","service":"twitter-bot","timestamp":"2025-09-04T09:44:45.988Z"}
+{"level":"error","message":"Tweet job 2 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:44:46.003Z"}
+{"imageFile":null,"level":"info","message":"Processing immediate tweet job: 2","service":"twitter-bot","text":"AI & ML:  Building the future, one algorithm at a time! 🚀🤖  What mind-blowing applications are YOU most excited about? #AI #ML","timestamp":"2025-09-04T09:44:48.004Z"}
+{"level":"error","message":"Failed to post tweet:","service":"twitter-bot","timestamp":"2025-09-04T09:44:48.284Z"}
+{"code":429,"keys":["error","type","code","headers","rateLimit","data"],"level":"error","message":"Error details: Request failed with code 429","service":"twitter-bot","timestamp":"2025-09-04T09:44:48.285Z","type":"object"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T09:44:48.289Z"}
+{"level":"error","message":"Tweet job 2 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:44:48.290Z"}
+{"level":"info","message":"Skipping database save for configuration error:","service":"twitter-bot","timestamp":"2025-09-04T09:44:48.291Z"}
+{"level":"error","message":"Tweet job 2 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:44:48.295Z"}
+{"imageFile":null,"level":"info","message":"Processing immediate tweet job: 2","service":"twitter-bot","text":"AI & ML:  Building the future, one algorithm at a time! 🚀🤖  What mind-blowing applications are YOU most excited about? #AI #ML","timestamp":"2025-09-04T09:44:54.304Z"}
+{"level":"error","message":"Failed to post tweet:","service":"twitter-bot","timestamp":"2025-09-04T09:44:54.757Z"}
+{"code":429,"keys":["error","type","code","headers","rateLimit","data"],"level":"error","message":"Error details: Request failed with code 429","service":"twitter-bot","timestamp":"2025-09-04T09:44:54.757Z","type":"object"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T09:44:54.759Z"}
+{"level":"error","message":"Tweet job 2 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:44:54.760Z"}
+{"level":"info","message":"Skipping database save for configuration error:","service":"twitter-bot","timestamp":"2025-09-04T09:44:54.760Z"}
+{"level":"error","message":"Tweet job 2 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:44:54.762Z"}
+{"level":"info","message":"Scheduled tweet created:","service":"twitter-bot","timestamp":"2025-09-04T09:45:38.298Z"}
+{"level":"info","message":"Added scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756979160000 with cron: */1 * * * *","service":"twitter-bot","timestamp":"2025-09-04T09:45:38.539Z"}
+{"level":"info","message":"Tweet scheduled successfully:","service":"twitter-bot","timestamp":"2025-09-04T09:45:38.540Z"}
+{"jobData":{"scheduleData":{"custom_prompt":"DAy 3 challanege wbout Web3 start with day 1","id":"b2b78ef0-57c9-4ccd-b7f7-0afc3fac58c8","image_prompt":null,"include_image":false,"schedule_type":"everyMinute","status":"scheduled","text":null}},"level":"info","message":"Processing scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756979160000","service":"twitter-bot","timestamp":"2025-09-04T09:46:00.024Z"}
+{"length":179,"level":"info","message":"AI tweet generated successfully:","prompt":"DAy 3 challanege wbout Web3 start with day 1...","service":"twitter-bot","timestamp":"2025-09-04T09:46:01.089Z"}
+{"level":"error","message":"Failed to post tweet:","service":"twitter-bot","timestamp":"2025-09-04T09:46:01.501Z"}
+{"code":429,"keys":["error","type","code","headers","rateLimit","data"],"level":"error","message":"Error details: Request failed with code 429","service":"twitter-bot","timestamp":"2025-09-04T09:46:01.502Z","type":"object"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T09:46:01.504Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756979160000 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:46:01.505Z"}
+{"level":"error","message":"Scheduled tweet job repeat:c43a515b11e2edfa7a70baf521849e3a:1756979160000 failed:","service":"twitter-bot","timestamp":"2025-09-04T09:46:01.509Z"}
+{"jobData":{"scheduleData":{"custom_prompt":"DAy 3 challanege wbout Web3 start with day 1","id":"b2b78ef0-57c9-4ccd-b7f7-0afc3fac58c8","image_prompt":null,"include_image":false,"schedule_type":"everyMinute","status":"scheduled","text":null}},"level":"info","message":"Processing scheduled tweet job: repeat:c43a515b11e2edfa7a70baf521849e3a:1756979160000","service":"twitter-bot","timestamp":"2025-09-04T09:46:06.523Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully...","service":"twitter-bot","timestamp":"2025-09-04T09:46:07.251Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T09:56:00.772Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T09:56:00.777Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T09:56:00.779Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T09:56:00.779Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:56:00.990Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:56:01.200Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:56:01.442Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:56:01.744Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T09:56:01.826Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:56:02.276Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:56:03.209Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:56:04.850Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-4078,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1615:16)","syscall":"connect","timestamp":"2025-09-04T09:56:06.881Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T09:56:08.918Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T09:56:18.892Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T09:57:29.286Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T09:57:29.292Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T09:57:29.293Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T09:57:29.294Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T09:57:29.476Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T09:57:30.096Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T09:57:34.282Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T09:57:34.286Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T09:57:34.287Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T09:57:34.288Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T09:57:34.397Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T09:57:34.882Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T10:01:18.911Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:01:35.957Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:01:35.963Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:01:35.964Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:01:35.965Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:01:36.131Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:01:36.678Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T10:01:37.176Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T10:07:24.010Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:10:43.940Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:10:43.950Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:10:43.962Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:10:43.965Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:10:44.299Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:10:44.612Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:10:51.178Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:10:51.182Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:10:51.184Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:10:51.185Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:10:51.385Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:10:51.718Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:11:01.289Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:11:01.293Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:11:01.294Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:11:01.295Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:11:01.465Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:11:01.960Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T10:11:02.174Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:11:28.051Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:11:28.060Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:11:28.066Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:11:28.068Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:11:28.231Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:11:28.585Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:11:32.783Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:11:32.787Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:11:32.788Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:11:32.789Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:11:32.941Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:11:33.303Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully...","service":"twitter-bot","timestamp":"2025-09-04T10:12:55.967Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:13:48.083Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:13:48.087Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:13:48.088Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:13:48.089Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:13:48.274Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:13:48.676Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T10:13:50.855Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T10:18:51.230Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:20:05.818Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:20:05.829Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:20:05.831Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:20:05.832Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:20:06.015Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:20:06.877Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:20:12.804Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:20:12.809Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:20:12.810Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:20:12.811Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:20:12.966Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:20:13.490Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T10:20:19.872Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:20:36.580Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:20:36.585Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:20:36.589Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:20:36.590Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:20:36.718Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:20:37.149Z"}
+{"level":"info","limit":0,"message":"Rate limit status updated:","remaining":0,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T10:20:38.559Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:21:36.414Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:21:36.418Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:21:36.424Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:21:36.426Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:21:36.693Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:21:37.548Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:21:41.642Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:21:41.649Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:21:41.655Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:21:41.656Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:21:41.787Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:21:42.026Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:21:49.453Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:21:49.458Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:21:49.459Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:21:49.460Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:21:49.675Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:21:50.204Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:24:12.815Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:24:12.821Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:24:12.822Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:24:12.823Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:24:12.969Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:24:13.340Z"}
+{"level":"info","limit":0,"message":"Rate limit status updated:","remaining":0,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T10:27:49.277Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:27:58.365Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:27:58.373Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:27:58.375Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:27:58.376Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:27:58.550Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:27:59.136Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:28:05.876Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:28:05.882Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:28:05.883Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:28:05.884Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:28:06.121Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:28:06.558Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:29:13.241Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:29:13.247Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:29:13.248Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:29:13.249Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:29:13.381Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:29:13.979Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:29:21.790Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:29:21.794Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:29:21.795Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:29:21.795Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:29:21.933Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:29:22.541Z"}
+{"level":"info","limit":0,"message":"Rate limit status updated:","remaining":0,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T10:29:41.642Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:29:52.641Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:29:52.644Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:29:52.645Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:29:52.646Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:29:52.942Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:29:53.447Z"}
+{"level":"info","limit":1,"message":"Rate limit status updated:","remaining":1,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T10:29:55.134Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:30:12.962Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:30:12.965Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:30:12.966Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:30:12.967Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:30:13.127Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:30:13.588Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T10:30:14.224Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:32:44.875Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:32:44.884Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:32:44.886Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:32:44.889Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:32:45.032Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:32:45.564Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:32:53.589Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:32:53.595Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:32:53.599Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:32:53.603Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:32:53.984Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:32:57.103Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:32:57.106Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:32:57.107Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:32:57.107Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:32:57.230Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:32:57.701Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T10:35:15.250Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T10:45:15.247Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:48:40.223Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:48:40.228Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:48:40.230Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:48:40.230Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:48:40.388Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:48:40.979Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T10:50:15.265Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:50:32.706Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:50:32.709Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:50:32.710Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:50:32.710Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:50:32.828Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:50:33.358Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:50:50.389Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:50:50.392Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:50:50.392Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:50:50.393Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:50:50.525Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:50:51.128Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:52:18.284Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:52:18.287Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:52:18.288Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:52:18.288Z"}
+{"level":"info","message":"Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:52:18.409Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:52:19.071Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:53:33.218Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:53:33.227Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:53:33.230Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:53:33.231Z"}
+{"level":"info","message":"✅ Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T10:53:33.405Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:53:33.969Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:55:03.941Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:55:03.944Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:55:03.945Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:55:03.946Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:55:04.429Z"}
+{"code":"ETIMEDOUT","errorno":"ETIMEDOUT","level":"error","message":"Redis Client Error: connect ETIMEDOUT","service":"twitter-bot","stack":"Error: connect ETIMEDOUT\n    at Socket.<anonymous> (S:\\X_automation - Copy\\node_modules\\ioredis\\built\\Redis.js:171:41)\n    at Object.onceWrapper (node:events:638:28)\n    at Socket.emit (node:events:524:28)\n    at Socket._onTimeout (node:net:602:8)\n    at listOnTimeout (node:internal/timers:594:17)\n    at process.processTimers (node:internal/timers:529:7)","syscall":"connect","timestamp":"2025-09-04T10:55:14.080Z"}
+{"code":"ETIMEDOUT","errorno":"ETIMEDOUT","level":"error","message":"Redis Client Error: connect ETIMEDOUT","service":"twitter-bot","stack":"Error: connect ETIMEDOUT\n    at Socket.<anonymous> (S:\\X_automation - Copy\\node_modules\\ioredis\\built\\Redis.js:171:41)\n    at Object.onceWrapper (node:events:638:28)\n    at Socket.emit (node:events:524:28)\n    at Socket._onTimeout (node:net:602:8)\n    at listOnTimeout (node:internal/timers:594:17)\n    at process.processTimers (node:internal/timers:529:7)","syscall":"connect","timestamp":"2025-09-04T10:55:24.148Z"}
+{"code":"ETIMEDOUT","errorno":"ETIMEDOUT","level":"error","message":"Redis Client Error: connect ETIMEDOUT","service":"twitter-bot","stack":"Error: connect ETIMEDOUT\n    at Socket.<anonymous> (S:\\X_automation - Copy\\node_modules\\ioredis\\built\\Redis.js:171:41)\n    at Object.onceWrapper (node:events:638:28)\n    at Socket.emit (node:events:524:28)\n    at Socket._onTimeout (node:net:602:8)\n    at listOnTimeout (node:internal/timers:594:17)\n    at process.processTimers (node:internal/timers:529:7)","syscall":"connect","timestamp":"2025-09-04T10:55:34.287Z"}
+{"code":"ETIMEDOUT","errorno":"ETIMEDOUT","level":"error","message":"Redis Client Error: connect ETIMEDOUT","service":"twitter-bot","stack":"Error: connect ETIMEDOUT\n    at Socket.<anonymous> (S:\\X_automation - Copy\\node_modules\\ioredis\\built\\Redis.js:171:41)\n    at Object.onceWrapper (node:events:638:28)\n    at Socket.emit (node:events:524:28)\n    at Socket._onTimeout (node:net:602:8)\n    at listOnTimeout (node:internal/timers:594:17)\n    at process.processTimers (node:internal/timers:529:7)","syscall":"connect","timestamp":"2025-09-04T10:55:44.457Z"}
+{"code":"ETIMEDOUT","errorno":"ETIMEDOUT","level":"error","message":"Redis Client Error: connect ETIMEDOUT","service":"twitter-bot","stack":"Error: connect ETIMEDOUT\n    at Socket.<anonymous> (S:\\X_automation - Copy\\node_modules\\ioredis\\built\\Redis.js:171:41)\n    at Object.onceWrapper (node:events:638:28)\n    at Socket.emit (node:events:524:28)\n    at Socket._onTimeout (node:net:602:8)\n    at listOnTimeout (node:internal/timers:594:17)\n    at process.processTimers (node:internal/timers:529:7)","syscall":"connect","timestamp":"2025-09-04T10:55:54.678Z"}
+{"code":"ETIMEDOUT","errorno":"ETIMEDOUT","level":"error","message":"Redis Client Error: connect ETIMEDOUT","service":"twitter-bot","stack":"Error: connect ETIMEDOUT\n    at Socket.<anonymous> (S:\\X_automation - Copy\\node_modules\\ioredis\\built\\Redis.js:171:41)\n    at Object.onceWrapper (node:events:638:28)\n    at Socket.emit (node:events:524:28)\n    at Socket._onTimeout (node:net:602:8)\n    at listOnTimeout (node:internal/timers:594:17)\n    at process.processTimers (node:internal/timers:529:7)","syscall":"connect","timestamp":"2025-09-04T10:56:04.955Z"}
+{"code":"ETIMEDOUT","errorno":"ETIMEDOUT","level":"error","message":"Redis Client Error: connect ETIMEDOUT","service":"twitter-bot","stack":"Error: connect ETIMEDOUT\n    at Socket.<anonymous> (S:\\X_automation - Copy\\node_modules\\ioredis\\built\\Redis.js:171:41)\n    at Object.onceWrapper (node:events:638:28)\n    at Socket.emit (node:events:524:28)\n    at Socket._onTimeout (node:net:602:8)\n    at listOnTimeout (node:internal/timers:594:17)\n    at process.processTimers (node:internal/timers:529:7)","syscall":"connect","timestamp":"2025-09-04T10:56:15.277Z"}
+{"code":"ETIMEDOUT","errorno":"ETIMEDOUT","level":"error","message":"Redis Client Error: connect ETIMEDOUT","service":"twitter-bot","stack":"Error: connect ETIMEDOUT\n    at Socket.<anonymous> (S:\\X_automation - Copy\\node_modules\\ioredis\\built\\Redis.js:171:41)\n    at Object.onceWrapper (node:events:638:28)\n    at Socket.emit (node:events:524:28)\n    at Socket._onTimeout (node:net:602:8)\n    at listOnTimeout (node:internal/timers:594:17)\n    at process.processTimers (node:internal/timers:529:7)","syscall":"connect","timestamp":"2025-09-04T10:56:25.665Z"}
+{"code":"ETIMEDOUT","errorno":"ETIMEDOUT","level":"error","message":"Redis Client Error: connect ETIMEDOUT","service":"twitter-bot","stack":"Error: connect ETIMEDOUT\n    at Socket.<anonymous> (S:\\X_automation - Copy\\node_modules\\ioredis\\built\\Redis.js:171:41)\n    at Object.onceWrapper (node:events:638:28)\n    at Socket.emit (node:events:524:28)\n    at Socket._onTimeout (node:net:602:8)\n    at listOnTimeout (node:internal/timers:594:17)\n    at process.processTimers (node:internal/timers:529:7)","syscall":"connect","timestamp":"2025-09-04T10:56:36.087Z"}
+{"code":"ETIMEDOUT","errorno":"ETIMEDOUT","level":"error","message":"Redis Client Error: connect ETIMEDOUT","service":"twitter-bot","stack":"Error: connect ETIMEDOUT\n    at Socket.<anonymous> (S:\\X_automation - Copy\\node_modules\\ioredis\\built\\Redis.js:171:41)\n    at Object.onceWrapper (node:events:638:28)\n    at Socket.emit (node:events:524:28)\n    at Socket._onTimeout (node:net:602:8)\n    at listOnTimeout (node:internal/timers:594:17)\n    at process.processTimers (node:internal/timers:529:7)","syscall":"connect","timestamp":"2025-09-04T10:56:46.558Z"}
+{"code":"ETIMEDOUT","errorno":"ETIMEDOUT","level":"error","message":"Redis Client Error: connect ETIMEDOUT","service":"twitter-bot","stack":"Error: connect ETIMEDOUT\n    at Socket.<anonymous> (S:\\X_automation - Copy\\node_modules\\ioredis\\built\\Redis.js:171:41)\n    at Object.onceWrapper (node:events:638:28)\n    at Socket.emit (node:events:524:28)\n    at Socket._onTimeout (node:net:602:8)\n    at listOnTimeout (node:internal/timers:594:17)\n    at process.processTimers (node:internal/timers:529:7)","syscall":"connect","timestamp":"2025-09-04T10:56:57.095Z"}
+{"code":"ETIMEDOUT","errorno":"ETIMEDOUT","level":"error","message":"Redis Client Error: connect ETIMEDOUT","service":"twitter-bot","stack":"Error: connect ETIMEDOUT\n    at Socket.<anonymous> (S:\\X_automation - Copy\\node_modules\\ioredis\\built\\Redis.js:171:41)\n    at Object.onceWrapper (node:events:638:28)\n    at Socket.emit (node:events:524:28)\n    at Socket._onTimeout (node:net:602:8)\n    at listOnTimeout (node:internal/timers:594:17)\n    at process.processTimers (node:internal/timers:529:7)","syscall":"connect","timestamp":"2025-09-04T10:57:07.664Z"}
+{"code":"ETIMEDOUT","errorno":"ETIMEDOUT","level":"error","message":"Redis Client Error: connect ETIMEDOUT","service":"twitter-bot","stack":"Error: connect ETIMEDOUT\n    at Socket.<anonymous> (S:\\X_automation - Copy\\node_modules\\ioredis\\built\\Redis.js:171:41)\n    at Object.onceWrapper (node:events:638:28)\n    at Socket.emit (node:events:524:28)\n    at Socket._onTimeout (node:net:602:8)\n    at listOnTimeout (node:internal/timers:594:17)\n    at process.processTimers (node:internal/timers:529:7)","syscall":"connect","timestamp":"2025-09-04T10:57:18.285Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T10:57:27.690Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T10:57:27.695Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T10:57:27.696Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T10:57:27.697Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T10:57:28.298Z"}
+{"code":"ETIMEDOUT","errorno":"ETIMEDOUT","level":"error","message":"Redis Client Error: connect ETIMEDOUT","service":"twitter-bot","stack":"Error: connect ETIMEDOUT\n    at Socket.<anonymous> (S:\\X_automation - Copy\\node_modules\\ioredis\\built\\Redis.js:171:41)\n    at Object.onceWrapper (node:events:638:28)\n    at Socket.emit (node:events:524:28)\n    at Socket._onTimeout (node:net:602:8)\n    at listOnTimeout (node:internal/timers:594:17)\n    at process.processTimers (node:internal/timers:529:7)","syscall":"connect","timestamp":"2025-09-04T10:57:37.778Z"}
+{"code":"ETIMEDOUT","errorno":"ETIMEDOUT","level":"error","message":"Redis Client Error: connect ETIMEDOUT","service":"twitter-bot","stack":"Error: connect ETIMEDOUT\n    at Socket.<anonymous> (S:\\X_automation - Copy\\node_modules\\ioredis\\built\\Redis.js:171:41)\n    at Object.onceWrapper (node:events:638:28)\n    at Socket.emit (node:events:524:28)\n    at Socket._onTimeout (node:net:602:8)\n    at listOnTimeout (node:internal/timers:594:17)\n    at process.processTimers (node:internal/timers:529:7)","syscall":"connect","timestamp":"2025-09-04T10:57:47.854Z"}
+{"code":"ETIMEDOUT","errorno":"ETIMEDOUT","level":"error","message":"Redis Client Error: connect ETIMEDOUT","service":"twitter-bot","stack":"Error: connect ETIMEDOUT\n    at Socket.<anonymous> (S:\\X_automation - Copy\\node_modules\\ioredis\\built\\Redis.js:171:41)\n    at Object.onceWrapper (node:events:638:28)\n    at Socket.emit (node:events:524:28)\n    at Socket._onTimeout (node:net:602:8)\n    at listOnTimeout (node:internal/timers:594:17)\n    at process.processTimers (node:internal/timers:529:7)","syscall":"connect","timestamp":"2025-09-04T10:57:58.003Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully...","service":"twitter-bot","timestamp":"2025-09-04T10:57:58.323Z"}
+{"level":"info","message":"Shutting down tweet processor...","service":"twitter-bot","timestamp":"2025-09-04T10:57:58.326Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T11:00:58.882Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T11:00:58.889Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T11:00:58.890Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T11:00:58.891Z"}
+{"level":"info","message":"✅ Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T11:00:59.199Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T11:01:00.288Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T11:01:20.758Z"}
+{"level":"info","message":"Scheduled tweet created:","service":"twitter-bot","timestamp":"2025-09-04T11:01:42.756Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully...","service":"twitter-bot","timestamp":"2025-09-04T11:04:50.764Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T11:04:57.413Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T11:04:57.417Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T11:04:57.419Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T11:04:57.420Z"}
+{"level":"info","message":"✅ Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T11:04:57.692Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T11:04:58.311Z"}
+{"level":"error","message":"AI tweet generation failed:","service":"twitter-bot","timestamp":"2025-09-04T11:05:02.170Z"}
+{"length":133,"level":"info","message":"AI tweet generated successfully:","prompt":"Hiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii...","service":"twitter-bot","timestamp":"2025-09-04T11:05:10.078Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T11:05:18.021Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully...","service":"twitter-bot","timestamp":"2025-09-04T11:06:13.754Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T11:06:18.497Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T11:06:18.500Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T11:06:18.502Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T11:06:18.502Z"}
+{"level":"info","message":"✅ Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T11:06:18.824Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T11:06:19.075Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T11:06:24.888Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully...","service":"twitter-bot","timestamp":"2025-09-04T11:08:00.166Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-04T11:08:40.927Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-04T11:08:40.931Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-04T11:08:40.932Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-04T11:08:40.933Z"}
+{"level":"info","message":"✅ Connected to Redis","service":"twitter-bot","timestamp":"2025-09-04T11:08:41.115Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-04T11:08:41.572Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T11:08:45.551Z"}
+{"level":"info","message":"Added tweet job to queue: 1","service":"twitter-bot","timestamp":"2025-09-04T11:08:45.565Z"}
+{"imageFile":null,"level":"info","message":"Processing immediate tweet job: 1","service":"twitter-bot","text":"HI","timestamp":"2025-09-04T11:08:45.644Z"}
+{"level":"error","message":"Failed to post tweet:","service":"twitter-bot","timestamp":"2025-09-04T11:08:46.266Z"}
+{"code":429,"keys":["error","type","code","headers","rateLimit","data"],"level":"error","message":"Error details: Request failed with code 429","service":"twitter-bot","timestamp":"2025-09-04T11:08:46.268Z","type":"object"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T11:08:46.272Z"}
+{"level":"error","message":"Tweet job 1 failed:","service":"twitter-bot","timestamp":"2025-09-04T11:08:46.273Z"}
+{"level":"info","message":"Skipping database save for configuration error:","service":"twitter-bot","timestamp":"2025-09-04T11:08:46.273Z"}
+{"level":"error","message":"Tweet job 1 failed:","service":"twitter-bot","timestamp":"2025-09-04T11:08:46.285Z"}
+{"imageFile":null,"level":"info","message":"Processing immediate tweet job: 1","service":"twitter-bot","text":"HI","timestamp":"2025-09-04T11:08:48.296Z"}
+{"level":"error","message":"Failed to post tweet:","service":"twitter-bot","timestamp":"2025-09-04T11:08:48.578Z"}
+{"code":429,"keys":["error","type","code","headers","rateLimit","data"],"level":"error","message":"Error details: Request failed with code 429","service":"twitter-bot","timestamp":"2025-09-04T11:08:48.579Z","type":"object"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T11:08:48.580Z"}
+{"level":"error","message":"Tweet job 1 failed:","service":"twitter-bot","timestamp":"2025-09-04T11:08:48.581Z"}
+{"level":"info","message":"Skipping database save for configuration error:","service":"twitter-bot","timestamp":"2025-09-04T11:08:48.582Z"}
+{"level":"error","message":"Tweet job 1 failed:","service":"twitter-bot","timestamp":"2025-09-04T11:08:48.587Z"}
+{"imageFile":null,"level":"info","message":"Processing immediate tweet job: 1","service":"twitter-bot","text":"HI","timestamp":"2025-09-04T11:08:54.600Z"}
+{"level":"error","message":"Failed to post tweet:","service":"twitter-bot","timestamp":"2025-09-04T11:08:55.013Z"}
+{"code":429,"keys":["error","type","code","headers","rateLimit","data"],"level":"error","message":"Error details: Request failed with code 429","service":"twitter-bot","timestamp":"2025-09-04T11:08:55.014Z","type":"object"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T11:08:55.016Z"}
+{"level":"error","message":"Tweet job 1 failed:","service":"twitter-bot","timestamp":"2025-09-04T11:08:55.017Z"}
+{"level":"info","message":"Skipping database save for configuration error:","service":"twitter-bot","timestamp":"2025-09-04T11:08:55.018Z"}
+{"level":"error","message":"Tweet job 1 failed:","service":"twitter-bot","timestamp":"2025-09-04T11:08:55.025Z"}
+{"level":"info","message":"Added tweet job to queue: 2","service":"twitter-bot","timestamp":"2025-09-04T11:09:02.814Z"}
+{"imageFile":null,"level":"info","message":"Processing immediate tweet job: 2","service":"twitter-bot","text":"Hey Lol","timestamp":"2025-09-04T11:09:02.820Z"}
+{"level":"error","message":"Failed to post tweet:","service":"twitter-bot","timestamp":"2025-09-04T11:09:03.190Z"}
+{"code":429,"keys":["error","type","code","headers","rateLimit","data"],"level":"error","message":"Error details: Request failed with code 429","service":"twitter-bot","timestamp":"2025-09-04T11:09:03.191Z","type":"object"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T11:09:03.192Z"}
+{"level":"error","message":"Tweet job 2 failed:","service":"twitter-bot","timestamp":"2025-09-04T11:09:03.193Z"}
+{"level":"info","message":"Skipping database save for configuration error:","service":"twitter-bot","timestamp":"2025-09-04T11:09:03.194Z"}
+{"level":"error","message":"Tweet job 2 failed:","service":"twitter-bot","timestamp":"2025-09-04T11:09:03.197Z"}
+{"imageFile":null,"level":"info","message":"Processing immediate tweet job: 2","service":"twitter-bot","text":"Hey Lol","timestamp":"2025-09-04T11:09:05.199Z"}
+{"level":"error","message":"Failed to post tweet:","service":"twitter-bot","timestamp":"2025-09-04T11:09:05.499Z"}
+{"code":429,"keys":["error","type","code","headers","rateLimit","data"],"level":"error","message":"Error details: Request failed with code 429","service":"twitter-bot","timestamp":"2025-09-04T11:09:05.500Z","type":"object"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-05T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-04T11:09:05.503Z"}
+{"level":"error","message":"Tweet job 2 failed:","service":"twitter-bot","timestamp":"2025-09-04T11:09:05.505Z"}
+{"level":"info","message":"Skipping database save for configuration error:","service":"twitter-bot","timestamp":"2025-09-04T11:09:05.506Z"}
+{"level":"error","message":"Tweet job 2 failed:","service":"twitter-bot","timestamp":"2025-09-04T11:09:05.515Z"}
+{"level":"info","message":"SIGINT received, shutting down gracefully...","service":"twitter-bot","timestamp":"2025-09-04T11:09:08.641Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-08T06:05:39.319Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-08T06:05:39.321Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-08T06:05:39.321Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-08T06:05:39.321Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:39.388Z"}
+{"level":"warn","message":"Cleanup warning:","service":"twitter-bot","timestamp":"2025-09-08T06:05:39.424Z"}
+{"level":"warn","message":"Cleanup select error:","service":"twitter-bot","timestamp":"2025-09-08T06:05:39.457Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:39.459Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:39.560Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:39.712Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:39.914Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:40.166Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:40.468Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:40.820Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:41.222Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:41.674Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:42.176Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:42.728Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:43.330Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:43.987Z"}
+{"level":"info","message":"Starting reply automation scheduler...","service":"twitter-bot","timestamp":"2025-09-08T06:05:44.324Z"}
+{"level":"info","message":"🤖 Reply automation service started","service":"twitter-bot","timestamp":"2025-09-08T06:05:44.325Z"}
+{"level":"error","message":"Failed to get bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T06:05:44.329Z"}
+{"level":"error","message":"Failed to schedule reply automation:","service":"twitter-bot","timestamp":"2025-09-08T06:05:44.330Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:44.688Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:45.440Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:46.241Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:47.093Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:47.996Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:48.949Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:49.951Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:51.004Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:52.106Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:53.258Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:54.461Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:55.715Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:57.019Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:58.410Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:05:59.811Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:06:01.266Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:06:02.768Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:06:04.320Z"}
+{"address":"127.0.0.1","code":"ECONNREFUSED","errno":-111,"level":"error","message":"Redis Client Error: connect ECONNREFUSED 127.0.0.1:6379","port":6379,"service":"twitter-bot","stack":"Error: connect ECONNREFUSED 127.0.0.1:6379\n    at TCPConnectWrap.afterConnect [as oncomplete] (node:net:1611:16)","syscall":"connect","timestamp":"2025-09-08T06:06:05.922Z"}
+{"level":"info","message":"✅ Connected to Redis","service":"twitter-bot","timestamp":"2025-09-08T06:06:07.577Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully...","service":"twitter-bot","timestamp":"2025-09-08T06:06:12.243Z"}
+{"level":"info","message":"Shutting down tweet processor...","service":"twitter-bot","timestamp":"2025-09-08T06:06:12.243Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-08T06:06:15.014Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-08T06:06:15.016Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-08T06:06:15.017Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-08T06:06:15.017Z"}
+{"level":"info","message":"✅ Connected to Redis","service":"twitter-bot","timestamp":"2025-09-08T06:06:15.083Z"}
+{"level":"warn","message":"Cleanup warning:","service":"twitter-bot","timestamp":"2025-09-08T06:06:15.118Z"}
+{"level":"warn","message":"Cleanup select error:","service":"twitter-bot","timestamp":"2025-09-08T06:06:15.123Z"}
+{"level":"info","message":"Starting reply automation scheduler...","service":"twitter-bot","timestamp":"2025-09-08T06:06:20.020Z"}
+{"level":"info","message":"🤖 Reply automation service started","service":"twitter-bot","timestamp":"2025-09-08T06:06:20.021Z"}
+{"level":"error","message":"Failed to get bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T06:06:20.025Z"}
+{"level":"error","message":"Failed to schedule reply automation:","service":"twitter-bot","timestamp":"2025-09-08T06:06:20.026Z"}
+{"level":"error","message":"Database health check failed:","service":"twitter-bot","timestamp":"2025-09-08T06:06:26.116Z"}
+{"level":"error","message":"Failed to get tweet stats:","service":"twitter-bot","timestamp":"2025-09-08T06:06:37.086Z"}
+{"level":"error","message":"Failed to get scheduled tweets:","service":"twitter-bot","timestamp":"2025-09-08T06:06:37.088Z"}
+{"level":"error","message":"Error loading dashboard:","service":"twitter-bot","timestamp":"2025-09-08T06:06:37.088Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-09T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-08T06:06:37.461Z"}
+{"level":"error","message":"Failed to get target accounts:","service":"twitter-bot","timestamp":"2025-09-08T06:06:37.475Z"}
+{"level":"error","message":"Failed to get target accounts:","service":"twitter-bot","timestamp":"2025-09-08T06:06:37.475Z"}
+{"level":"error","message":"Failed to get bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T06:06:37.661Z"}
+{"level":"error","message":"Failed to get bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T06:06:37.663Z"}
+{"level":"error","message":"Failed to get today reply count:","service":"twitter-bot","timestamp":"2025-09-08T06:06:37.665Z"}
+{"level":"error","message":"Failed to get total reply count:","service":"twitter-bot","timestamp":"2025-09-08T06:06:37.670Z"}
+{"level":"error","message":"Failed to get bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T06:06:37.673Z"}
+{"level":"error","message":"Failed to get reply stats:","service":"twitter-bot","timestamp":"2025-09-08T06:06:37.673Z"}
+{"level":"error","message":"Failed to get reply stats:","service":"twitter-bot","timestamp":"2025-09-08T06:06:37.673Z"}
+{"level":"error","message":"Failed to get account stats:","service":"twitter-bot","timestamp":"2025-09-08T06:06:37.683Z"}
+{"level":"error","message":"Failed to get scheduled tweets:","service":"twitter-bot","timestamp":"2025-09-08T06:06:49.110Z"}
+{"level":"error","message":"Error loading dashboard:","service":"twitter-bot","timestamp":"2025-09-08T06:06:49.110Z"}
+{"level":"error","message":"Failed to get tweet stats:","service":"twitter-bot","timestamp":"2025-09-08T06:06:49.123Z"}
+{"level":"error","message":"Failed to get target accounts:","service":"twitter-bot","timestamp":"2025-09-08T06:06:49.399Z"}
+{"level":"error","message":"Failed to get target accounts:","service":"twitter-bot","timestamp":"2025-09-08T06:06:49.400Z"}
+{"level":"error","message":"Failed to get bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T06:06:49.461Z"}
+{"level":"error","message":"Failed to get bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T06:06:49.461Z"}
+{"level":"error","message":"Failed to get today reply count:","service":"twitter-bot","timestamp":"2025-09-08T06:06:49.462Z"}
+{"level":"error","message":"Failed to get total reply count:","service":"twitter-bot","timestamp":"2025-09-08T06:06:49.463Z"}
+{"level":"error","message":"Failed to get bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T06:06:49.463Z"}
+{"level":"error","message":"Failed to get reply stats:","service":"twitter-bot","timestamp":"2025-09-08T06:06:49.464Z"}
+{"level":"error","message":"Failed to get reply stats:","service":"twitter-bot","timestamp":"2025-09-08T06:06:49.464Z"}
+{"level":"error","message":"Failed to get account stats:","service":"twitter-bot","timestamp":"2025-09-08T06:06:49.468Z"}
+{"level":"error","message":"Failed to get scheduled tweets:","service":"twitter-bot","timestamp":"2025-09-08T06:06:58.803Z"}
+{"level":"error","message":"Error loading dashboard:","service":"twitter-bot","timestamp":"2025-09-08T06:06:58.803Z"}
+{"level":"error","message":"Failed to get tweet stats:","service":"twitter-bot","timestamp":"2025-09-08T06:06:58.807Z"}
+{"level":"error","message":"Failed to get target accounts:","service":"twitter-bot","timestamp":"2025-09-08T06:06:59.101Z"}
+{"level":"error","message":"Failed to get target accounts:","service":"twitter-bot","timestamp":"2025-09-08T06:06:59.101Z"}
+{"level":"error","message":"Failed to get bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T06:06:59.107Z"}
+{"level":"error","message":"Failed to get bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T06:06:59.107Z"}
+{"level":"error","message":"Failed to get today reply count:","service":"twitter-bot","timestamp":"2025-09-08T06:06:59.158Z"}
+{"level":"error","message":"Failed to get total reply count:","service":"twitter-bot","timestamp":"2025-09-08T06:06:59.159Z"}
+{"level":"error","message":"Failed to get bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T06:06:59.160Z"}
+{"level":"error","message":"Failed to get reply stats:","service":"twitter-bot","timestamp":"2025-09-08T06:06:59.160Z"}
+{"level":"error","message":"Failed to get reply stats:","service":"twitter-bot","timestamp":"2025-09-08T06:06:59.160Z"}
+{"level":"error","message":"Failed to get account stats:","service":"twitter-bot","timestamp":"2025-09-08T06:06:59.164Z"}
+{"level":"error","message":"Failed to get scheduled tweets:","service":"twitter-bot","timestamp":"2025-09-08T06:07:09.697Z"}
+{"level":"error","message":"Error loading dashboard:","service":"twitter-bot","timestamp":"2025-09-08T06:07:09.698Z"}
+{"level":"error","message":"Failed to get tweet stats:","service":"twitter-bot","timestamp":"2025-09-08T06:07:09.702Z"}
+{"level":"error","message":"Failed to get target accounts:","service":"twitter-bot","timestamp":"2025-09-08T06:07:09.988Z"}
+{"level":"error","message":"Failed to get target accounts:","service":"twitter-bot","timestamp":"2025-09-08T06:07:09.988Z"}
+{"level":"error","message":"Failed to get bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T06:07:09.994Z"}
+{"level":"error","message":"Failed to get bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T06:07:09.994Z"}
+{"level":"error","message":"Failed to get today reply count:","service":"twitter-bot","timestamp":"2025-09-08T06:07:09.995Z"}
+{"level":"error","message":"Failed to get total reply count:","service":"twitter-bot","timestamp":"2025-09-08T06:07:09.996Z"}
+{"level":"error","message":"Failed to get bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T06:07:09.996Z"}
+{"level":"error","message":"Failed to get reply stats:","service":"twitter-bot","timestamp":"2025-09-08T06:07:09.997Z"}
+{"level":"error","message":"Failed to get reply stats:","service":"twitter-bot","timestamp":"2025-09-08T06:07:09.997Z"}
+{"level":"error","message":"Failed to get account stats:","service":"twitter-bot","timestamp":"2025-09-08T06:07:10.058Z"}
+{"level":"error","message":"Failed to get scheduled tweets:","service":"twitter-bot","timestamp":"2025-09-08T06:07:18.766Z"}
+{"level":"error","message":"Error loading dashboard:","service":"twitter-bot","timestamp":"2025-09-08T06:07:18.766Z"}
+{"level":"error","message":"Failed to get tweet stats:","service":"twitter-bot","timestamp":"2025-09-08T06:07:18.851Z"}
+{"level":"error","message":"Failed to get target accounts:","service":"twitter-bot","timestamp":"2025-09-08T06:07:25.474Z"}
+{"level":"error","message":"Failed to get target accounts:","service":"twitter-bot","timestamp":"2025-09-08T06:07:25.475Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully...","service":"twitter-bot","timestamp":"2025-09-08T06:08:53.138Z"}
+{"level":"info","message":"Shutting down tweet processor...","service":"twitter-bot","timestamp":"2025-09-08T06:08:53.140Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-08T06:08:55.905Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-08T06:08:55.907Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-08T06:08:55.907Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-08T06:08:55.908Z"}
+{"level":"info","message":"✅ Connected to Redis","service":"twitter-bot","timestamp":"2025-09-08T06:08:55.972Z"}
+{"level":"warn","message":"Cleanup warning:","service":"twitter-bot","timestamp":"2025-09-08T06:08:56.014Z"}
+{"level":"warn","message":"Cleanup select error:","service":"twitter-bot","timestamp":"2025-09-08T06:08:56.028Z"}
+{"level":"info","message":"Starting reply automation scheduler...","service":"twitter-bot","timestamp":"2025-09-08T06:09:00.913Z"}
+{"level":"info","message":"🤖 Reply automation service started","service":"twitter-bot","timestamp":"2025-09-08T06:09:00.914Z"}
+{"level":"error","message":"Failed to get bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T06:09:00.921Z"}
+{"level":"error","message":"Failed to schedule reply automation:","service":"twitter-bot","timestamp":"2025-09-08T06:09:00.921Z"}
+{"level":"error","message":"Failed to get target accounts:","service":"twitter-bot","timestamp":"2025-09-08T06:09:10.612Z"}
+{"level":"error","message":"Failed to get target accounts:","service":"twitter-bot","timestamp":"2025-09-08T06:09:10.612Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully...","service":"twitter-bot","timestamp":"2025-09-08T06:10:11.602Z"}
+{"level":"info","message":"Shutting down tweet processor...","service":"twitter-bot","timestamp":"2025-09-08T06:10:11.602Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-08T06:10:14.385Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-08T06:10:14.388Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-08T06:10:14.388Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-08T06:10:14.388Z"}
+{"level":"info","message":"✅ Connected to Redis","service":"twitter-bot","timestamp":"2025-09-08T06:10:14.459Z"}
+{"level":"warn","message":"Cleanup warning:","service":"twitter-bot","timestamp":"2025-09-08T06:10:14.495Z"}
+{"level":"warn","message":"Cleanup select error:","service":"twitter-bot","timestamp":"2025-09-08T06:10:14.500Z"}
+{"level":"info","message":"Starting reply automation scheduler...","service":"twitter-bot","timestamp":"2025-09-08T06:10:19.393Z"}
+{"level":"info","message":"🤖 Reply automation service started","service":"twitter-bot","timestamp":"2025-09-08T06:10:19.394Z"}
+{"level":"error","message":"Failed to get bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T06:10:19.398Z"}
+{"level":"error","message":"Failed to schedule reply automation:","service":"twitter-bot","timestamp":"2025-09-08T06:10:19.399Z"}
+{"level":"error","message":"Failed to get target accounts:","service":"twitter-bot","timestamp":"2025-09-08T06:10:22.473Z"}
+{"level":"error","message":"Failed to get target accounts:","service":"twitter-bot","timestamp":"2025-09-08T06:10:22.473Z"}
+{"level":"error","message":"Failed to get target accounts:","service":"twitter-bot","timestamp":"2025-09-08T06:10:42.813Z"}
+{"level":"info","message":"Getting all target accounts, demo mode:","service":"twitter-bot","timestamp":"2025-09-08T06:11:02.291Z"}
+{"level":"error","message":"Failed to get target accounts:","service":"twitter-bot","timestamp":"2025-09-08T06:11:02.294Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully...","service":"twitter-bot","timestamp":"2025-09-08T06:11:33.467Z"}
+{"level":"info","message":"Shutting down tweet processor...","service":"twitter-bot","timestamp":"2025-09-08T06:11:33.467Z"}
+{"level":"warn","message":"🚨 DEMO MODE: Application is running in demo mode.","service":"twitter-bot","timestamp":"2025-09-08T06:11:35.830Z"}
+{"level":"warn","message":"To enable full functionality, please configure the following environment variables:","service":"twitter-bot","timestamp":"2025-09-08T06:11:35.832Z"}
+{"level":"warn","message":"- SUPABASE_URL: Your Supabase project URL","service":"twitter-bot","timestamp":"2025-09-08T06:11:35.832Z"}
+{"level":"warn","message":"- SUPABASE_KEY: Your Supabase API key","service":"twitter-bot","timestamp":"2025-09-08T06:11:35.832Z"}
+{"level":"warn","message":"- TWITTER_API_KEY: Your Twitter API key","service":"twitter-bot","timestamp":"2025-09-08T06:11:35.833Z"}
+{"level":"warn","message":"- TWITTER_API_SECRET: Your Twitter API secret","service":"twitter-bot","timestamp":"2025-09-08T06:11:35.833Z"}
+{"level":"warn","message":"- TWITTER_ACCESS_TOKEN: Your Twitter access token","service":"twitter-bot","timestamp":"2025-09-08T06:11:35.833Z"}
+{"level":"warn","message":"- TWITTER_ACCESS_SECRET: Your Twitter access secret","service":"twitter-bot","timestamp":"2025-09-08T06:11:35.833Z"}
+{"level":"warn","message":"- GEMINI_API_KEY: Your Google Gemini API key","service":"twitter-bot","timestamp":"2025-09-08T06:11:35.833Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-08T06:11:36.198Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-08T06:11:36.199Z"}
+{"level":"info","message":"Mode: DEMO","service":"twitter-bot","timestamp":"2025-09-08T06:11:36.199Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-08T06:11:36.200Z"}
+{"level":"info","message":"🎭 Demo Mode: Configure API keys in .env file to enable full functionality","service":"twitter-bot","timestamp":"2025-09-08T06:11:36.200Z"}
+{"level":"info","message":"✅ Connected to Redis","service":"twitter-bot","timestamp":"2025-09-08T06:11:36.209Z"}
+{"level":"info","message":"Getting all target accounts, demo mode:","service":"twitter-bot","timestamp":"2025-09-08T06:11:50.386Z"}
+{"level":"info","message":"Returning demo data for target accounts","service":"twitter-bot","timestamp":"2025-09-08T06:11:50.387Z"}
+{"level":"info","message":"Getting all target accounts, demo mode:","service":"twitter-bot","timestamp":"2025-09-08T06:12:13.472Z"}
+{"level":"info","message":"Returning demo data for target accounts","service":"twitter-bot","timestamp":"2025-09-08T06:12:13.472Z"}
+{"level":"info","message":"Getting all target accounts, demo mode:","service":"twitter-bot","timestamp":"2025-09-08T06:12:24.477Z"}
+{"level":"info","message":"Returning demo data for target accounts","service":"twitter-bot","timestamp":"2025-09-08T06:12:24.478Z"}
+{"level":"info","message":"Getting all target accounts, demo mode:","service":"twitter-bot","timestamp":"2025-09-08T06:12:35.497Z"}
+{"level":"info","message":"Returning demo data for target accounts","service":"twitter-bot","timestamp":"2025-09-08T06:12:35.497Z"}
+{"level":"info","message":"Getting all target accounts, demo mode:","service":"twitter-bot","timestamp":"2025-09-08T06:12:45.224Z"}
+{"level":"info","message":"Returning demo data for target accounts","service":"twitter-bot","timestamp":"2025-09-08T06:12:45.224Z"}

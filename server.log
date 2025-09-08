@@ -1,0 +1,32 @@
+
+> twitterbot@1.0.0 start
+> node index.js
+
+[dotenv@17.2.1] injecting env (17) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+[dotenv@17.2.1] injecting env (0) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+[33mwarn[39m: 🚨 DEMO MODE: Application is running in demo mode. {"service":"twitter-bot","timestamp":"2025-09-08T06:11:35.830Z"}
+[33mwarn[39m: To enable full functionality, please configure the following environment variables: {"service":"twitter-bot","timestamp":"2025-09-08T06:11:35.832Z"}
+[33mwarn[39m: - SUPABASE_URL: Your Supabase project URL {"service":"twitter-bot","timestamp":"2025-09-08T06:11:35.832Z"}
+[33mwarn[39m: - SUPABASE_KEY: Your Supabase API key {"service":"twitter-bot","timestamp":"2025-09-08T06:11:35.832Z"}
+[33mwarn[39m: - TWITTER_API_KEY: Your Twitter API key {"service":"twitter-bot","timestamp":"2025-09-08T06:11:35.833Z"}
+[33mwarn[39m: - TWITTER_API_SECRET: Your Twitter API secret {"service":"twitter-bot","timestamp":"2025-09-08T06:11:35.833Z"}
+[33mwarn[39m: - TWITTER_ACCESS_TOKEN: Your Twitter access token {"service":"twitter-bot","timestamp":"2025-09-08T06:11:35.833Z"}
+[33mwarn[39m: - TWITTER_ACCESS_SECRET: Your Twitter access secret {"service":"twitter-bot","timestamp":"2025-09-08T06:11:35.833Z"}
+[33mwarn[39m: - GEMINI_API_KEY: Your Google Gemini API key {"service":"twitter-bot","timestamp":"2025-09-08T06:11:35.833Z"}
+[dotenv@17.2.1] injecting env (0) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+[32minfo[39m: 🚀 Twitter Bot server running on port 8080 {"service":"twitter-bot","timestamp":"2025-09-08T06:11:36.198Z"}
+[32minfo[39m: Environment: development {"service":"twitter-bot","timestamp":"2025-09-08T06:11:36.199Z"}
+[32minfo[39m: Mode: DEMO {"service":"twitter-bot","timestamp":"2025-09-08T06:11:36.199Z"}
+[32minfo[39m: Health check: http://localhost:8080/health {"service":"twitter-bot","timestamp":"2025-09-08T06:11:36.200Z"}
+[32minfo[39m: 🎭 Demo Mode: Configure API keys in .env file to enable full functionality {"service":"twitter-bot","timestamp":"2025-09-08T06:11:36.200Z"}
+[32minfo[39m: ✅ Connected to Redis {"service":"twitter-bot","timestamp":"2025-09-08T06:11:36.209Z"}
+[32minfo[39m: Getting all target accounts, demo mode: {"service":"twitter-bot","timestamp":"2025-09-08T06:11:50.386Z"}
+[32minfo[39m: Returning demo data for target accounts {"service":"twitter-bot","timestamp":"2025-09-08T06:11:50.387Z"}
+[32minfo[39m: Getting all target accounts, demo mode: {"service":"twitter-bot","timestamp":"2025-09-08T06:12:13.472Z"}
+[32minfo[39m: Returning demo data for target accounts {"service":"twitter-bot","timestamp":"2025-09-08T06:12:13.472Z"}
+[32minfo[39m: Getting all target accounts, demo mode: {"service":"twitter-bot","timestamp":"2025-09-08T06:12:24.477Z"}
+[32minfo[39m: Returning demo data for target accounts {"service":"twitter-bot","timestamp":"2025-09-08T06:12:24.478Z"}
+[32minfo[39m: Getting all target accounts, demo mode: {"service":"twitter-bot","timestamp":"2025-09-08T06:12:35.497Z"}
+[32minfo[39m: Returning demo data for target accounts {"service":"twitter-bot","timestamp":"2025-09-08T06:12:35.497Z"}
+[32minfo[39m: Getting all target accounts, demo mode: {"service":"twitter-bot","timestamp":"2025-09-08T06:12:45.224Z"}
+[32minfo[39m: Returning demo data for target accounts {"service":"twitter-bot","timestamp":"2025-09-08T06:12:45.224Z"}
