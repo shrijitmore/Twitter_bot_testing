@@ -313,11 +313,11 @@ class TargetAccountService {
       const { data, error } = await supabase
         .from(this.tables.botPreferences)
         .insert([{
-          max_accounts_per_cycle: 3,
+          max_accounts_per_cycle: 2,
           max_replies_per_tweet: 1,
-          check_frequency_minutes: 15,
-          is_testing_mode: true,
-          daily_reply_limit: 8
+          check_frequency_minutes: 240, // 4 hours (2-3 times per day as requested)
+          is_testing_mode: false, // Default to production mode
+          daily_reply_limit: 5 // Conservative limit to avoid appearing spammy
         }])
         .select()
         .single();
