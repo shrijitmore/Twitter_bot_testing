@@ -178,59 +178,75 @@
         <div class="bg-white shadow-lg rounded-xl p-6 border border-gray-200">
           <h2 class="text-xl font-semibold text-gray-800 mb-4 flex items-center">
             <i class="fas fa-users mr-2 text-indigo-500"></i>
-            Target Accounts & Reply Automation
+            Auto-Reply Bot Configuration
           </h2>
+          
+          <!-- Bot Instructions -->
+          <div class="mb-6 p-4 bg-gradient-to-r from-blue-50 to-indigo-50 rounded-lg border-l-4 border-indigo-400">
+            <h3 class="font-medium text-indigo-800 mb-2 flex items-center">
+              <i class="fas fa-info-circle mr-2"></i>
+              How the Auto-Reply Bot Works
+            </h3>
+            <ul class="text-sm text-indigo-700 space-y-1 ml-4">
+              <li>• <strong>Add Target Accounts:</strong> Enter Twitter handles below (e.g., OpenAI, elonmusk)</li>
+              <li>• <strong>Smart Monitoring:</strong> Bot checks for new posts from these accounts</li>
+              <li>• <strong>Human-like Replies:</strong> AI analyzes both text and images to create positive, natural responses</li>
+              <li>• <strong>No Duplicates:</strong> Skips posts you've already replied to</li>
+              <li>• <strong>Frequency Control:</strong> Customize how often to check and reply (2-3 times daily recommended)</li>
+              <li>• <strong>Clean Replies:</strong> No hashtags, no spam - just genuine engagement</li>
+            </ul>
+          </div>
           
           <!-- Bot Preferences -->
           <div class="mb-6 p-4 bg-gradient-to-r from-indigo-50 to-blue-50 rounded-lg border">
             <div class="flex justify-between items-center mb-3">
-              <h3 class="font-medium text-gray-800">Bot Settings</h3>
+              <h3 class="font-medium text-gray-800">Current Bot Settings</h3>
               <button onclick="refreshReplyStats()" class="text-indigo-600 hover:text-indigo-800 text-sm">
                 <i class="fas fa-sync-alt mr-1"></i>Refresh
               </button>
             </div>
             
             <div id="botPreferences" class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
-              <div class="text-center">
+              <div class="text-center p-3 bg-white rounded-lg">
                 <div class="text-2xl font-bold text-indigo-600" id="maxAccountsDisplay">-</div>
-                <div class="text-xs text-gray-600">Max Accounts/Cycle</div>
+                <div class="text-xs text-gray-600">Accounts per Check</div>
               </div>
-              <div class="text-center">
+              <div class="text-center p-3 bg-white rounded-lg">
                 <div class="text-2xl font-bold text-green-600" id="checkFrequencyDisplay">-</div>
-                <div class="text-xs text-gray-600">Check Every (min)</div>
+                <div class="text-xs text-gray-600">Hours Between Checks</div>
               </div>
-              <div class="text-center">
+              <div class="text-center p-3 bg-white rounded-lg">
                 <div class="text-2xl font-bold text-purple-600" id="dailyReplyLimitDisplay">-</div>
-                <div class="text-xs text-gray-600">Daily Reply Limit</div>
+                <div class="text-xs text-gray-600">Max Replies/Day</div>
               </div>
             </div>
             
             <div class="flex items-center justify-between">
               <div class="flex items-center space-x-2">
                 <span id="testingModeIndicator" class="px-2 py-1 rounded-full text-xs font-medium">-</span>
-                <span class="text-sm text-gray-600">Testing Mode</span>
+                <span class="text-sm text-gray-600">Testing Mode (safe mode for testing)</span>
               </div>
-              <button onclick="openPreferencesModal()" class="bg-indigo-600 hover:bg-indigo-700 text-white px-3 py-1 rounded text-sm transition">
-                <i class="fas fa-cog mr-1"></i>Settings
+              <button onclick="openPreferencesModal()" class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm transition">
+                <i class="fas fa-cog mr-1"></i>Configure Settings
               </button>
             </div>
             
             <!-- Reply Stats -->
             <div class="mt-4 pt-4 border-t border-indigo-200">
               <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
-                <div>
+                <div class="p-2 bg-white rounded">
                   <div class="text-lg font-bold text-blue-600" id="totalAccountsCount">-</div>
                   <div class="text-xs text-gray-600">Total Accounts</div>
                 </div>
-                <div>
+                <div class="p-2 bg-white rounded">
                   <div class="text-lg font-bold text-green-600" id="activeAccountsCount">-</div>
-                  <div class="text-xs text-gray-600">Active</div>
+                  <div class="text-xs text-gray-600">Active Accounts</div>
                 </div>
-                <div>
+                <div class="p-2 bg-white rounded">
                   <div class="text-lg font-bold text-purple-600" id="todayRepliesCount">-</div>
                   <div class="text-xs text-gray-600">Replies Today</div>
                 </div>
-                <div>
+                <div class="p-2 bg-white rounded">
                   <div class="text-lg font-bold text-orange-600" id="totalRepliesCount">-</div>
                   <div class="text-xs text-gray-600">Total Replies</div>
                 </div>
@@ -240,23 +256,33 @@
 
           <!-- Add New Account -->
           <div class="mb-6">
-            <h3 class="font-medium text-gray-800 mb-3">Add Target Account</h3>
+            <h3 class="font-medium text-gray-800 mb-3 flex items-center">
+              <i class="fas fa-plus-circle mr-2 text-green-500"></i>
+              Add Target Account to Monitor
+            </h3>
             <div class="flex space-x-2">
-              <input type="text" id="newAccountHandle" placeholder="Enter Twitter handle (e.g., OpenAI)" 
+              <input type="text" id="newAccountHandle" placeholder="Enter Twitter handle (e.g., OpenAI, elonmusk)" 
                      class="flex-1 border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:border-transparent">
-              <button onclick="addTargetAccount()" class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg transition flex items-center">
-                <i class="fas fa-plus mr-2"></i>Add
+              <button onclick="addTargetAccount()" class="bg-green-600 hover:bg-green-700 text-white px-6 py-2 rounded-lg transition flex items-center">
+                <i class="fas fa-plus mr-2"></i>Add Account
               </button>
             </div>
+            <p class="text-xs text-gray-500 mt-1">
+              <i class="fas fa-lightbulb mr-1"></i>
+              Tip: Add accounts that regularly post content you want to engage with
+            </p>
           </div>
 
           <!-- Target Accounts List -->
           <div>
             <div class="flex justify-between items-center mb-3">
-              <h3 class="font-medium text-gray-800">Target Accounts</h3>
+              <h3 class="font-medium text-gray-800 flex items-center">
+                <i class="fas fa-list mr-2 text-blue-500"></i>
+                Monitored Accounts
+              </h3>
               <div class="flex space-x-2">
                 <button onclick="triggerManualCheck()" class="bg-green-600 hover:bg-green-700 text-white px-3 py-1 rounded text-sm transition">
-                  <i class="fas fa-play mr-1"></i>Manual Check
+                  <i class="fas fa-play mr-1"></i>Test Run
                 </button>
                 <button onclick="refreshTargetAccounts()" class="bg-gray-600 hover:bg-gray-700 text-white px-3 py-1 rounded text-sm transition">
                   <i class="fas fa-sync-alt mr-1"></i>Refresh
