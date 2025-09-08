@@ -345,10 +345,19 @@ class TargetAccountService {
         Object.entries(updates).filter(([_, value]) => value !== undefined)
       );
 
+      // First get the existing record to get its ID
+      const { data: existing, error: getError } = await supabase
+        .from(this.tables.botPreferences)
+        .select('id')
+        .limit(1)
+        .single();
+
+      if (getError) throw getError;
+
       const { data, error } = await supabase
         .from(this.tables.botPreferences)
         .update(cleanUpdates)
-        .limit(1)
+        .eq('id', existing.id)
         .select()
         .single();
 
