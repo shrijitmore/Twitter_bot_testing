@@ -133,8 +133,8 @@ class ReplyAutomationService {
 
   async processAccountTweets(account, preferences) {
     try {
-      // Fetch recent tweets from the target account
-      const tweets = await this.fetchAccountTweets(account.handle, 5); // Get last 5 tweets
+      // Fetch recent tweets from the target account with enhanced details
+      const tweets = await this.fetchAccountTweets(account.handle, 3); // Get last 3 tweets for better analysis
       
       if (tweets.length === 0) {
         logger.info(`No recent tweets found for @${account.handle}`);
@@ -152,17 +152,11 @@ class ReplyAutomationService {
             continue;
           }
 
-          // Check if tweet is recent enough (within last 24 hours for relevance)
+          // Check if tweet is recent enough (within last 6 hours for relevance)
           const tweetTime = new Date(tweet.created_at);
           const hoursAgo = (Date.now() - tweetTime.getTime()) / (1000 * 60 * 60);
-          if (hoursAgo > 24) {
+          if (hoursAgo > 6) {
             logger.debug(`Tweet ${tweet.id} is too old (${hoursAgo.toFixed(1)} hours ago)`);
-            continue;
-          }
-
-          // Filter tweets based on content (AI/Web3/Tech topics)
-          if (!this.isTweetRelevant(tweet.text)) {
-            logger.debug(`Tweet ${tweet.id} not relevant for replies`);
             continue;
           }
 
@@ -180,8 +174,8 @@ class ReplyAutomationService {
             break;
           }
 
-          // Generate AI reply
-          const reply = await this.generateReply(tweet.text, account.handle);
+          // Generate AI reply based on tweet content and attachments
+          const reply = await this.generateContextualReply(tweet, account.handle);
           
           if (preferences.is_testing_mode) {
             // In testing mode, just log what would be posted
@@ -216,7 +210,7 @@ class ReplyAutomationService {
             logger.info(`Successfully replied to @${account.handle}: ${replyResult.data.id}`);
           }
 
-          // Respect max replies per tweet setting
+          // Respect max replies per account setting
           if (repliesSent >= preferences.max_replies_per_tweet) {
             logger.info(`Reached max replies per account (${preferences.max_replies_per_tweet})`);
             break;
@@ -247,7 +241,7 @@ class ReplyAutomationService {
     }
   }
 
-  async fetchAccountTweets(handle, count = 5) {
+  async fetchAccountTweets(handle, count = 3) {
     try {
       // Get user by username
       const user = await this.client.v2.userByUsername(handle);
@@ -256,11 +250,13 @@ class ReplyAutomationService {
         return [];
       }
 
-      // Get user's recent tweets
+      // Get user's recent tweets with expanded data
       const tweets = await this.client.v2.userTimeline(user.data.id, {
         max_results: count,
         exclude: ['retweets', 'replies'], // Only get original tweets
-        'tweet.fields': ['created_at', 'public_metrics', 'context_annotations']
+        'tweet.fields': ['created_at', 'public_metrics', 'context_annotations', 'attachments', 'entities'],
+        'media.fields': ['type', 'url', 'preview_image_url', 'alt_text'],
+        expansions: ['attachments.media_keys']
       });
 
       if (!tweets.data) {
@@ -268,8 +264,30 @@ class ReplyAutomationService {
         return [];
       }
 
-      logger.info(`Fetched ${tweets.data.length} tweets for @${handle}`);
-      return tweets.data;
+      // Enhance tweets with media information
+      const enhancedTweets = tweets.data.map(tweet => {
+        let mediaInfo = null;
+        if (tweets.includes && tweets.includes.media && tweet.attachments) {
+          const tweetMedia = tweets.includes.media.find(media => 
+            tweet.attachments.media_keys.includes(media.media_key)
+          );
+          if (tweetMedia) {
+            mediaInfo = {
+              type: tweetMedia.type,
+              url: tweetMedia.url || tweetMedia.preview_image_url,
+              alt_text: tweetMedia.alt_text
+            };
+          }
+        }
+        
+        return {
+          ...tweet,
+          media: mediaInfo
+        };
+      });
+
+      logger.info(`Fetched ${enhancedTweets.length} tweets for @${handle}`);
+      return enhancedTweets;
 
     } catch (error) {
       logger.error(`Failed to fetch tweets for @${handle}:`, error.message);
@@ -281,7 +299,8 @@ class ReplyAutomationService {
             id: 'demo-tweet-1',
             text: 'Excited about the latest developments in AI and machine learning! The future is here.',
             created_at: new Date().toISOString(),
-            public_metrics: { like_count: 10, retweet_count: 5 }
+            public_metrics: { like_count: 10, retweet_count: 5 },
+            media: null
           }
         ];
       }
@@ -290,18 +309,37 @@ class ReplyAutomationService {
     }
   }
 
-  async generateReply(tweetText, accountHandle) {
+  async generateContextualReply(tweet, accountHandle) {
     try {
-      const prompt = `Generate a short, conversational reply to this tweet from @${accountHandle}: "${tweetText}"
+      // Build context for AI
+      let contentDescription = tweet.text;
+      
+      // Add media context if available
+      if (tweet.media) {
+        const mediaType = tweet.media.type;
+        const altText = tweet.media.alt_text || '';
+        contentDescription += `\n[This tweet includes a ${mediaType}`;
+        if (altText) {
+          contentDescription += ` with description: "${altText}"`;
+        }
+        contentDescription += ']';
+      }
+
+      const prompt = `Generate a positive, human-like reply to this tweet from @${accountHandle}:
+
+"${contentDescription}"
 
 Requirements:
 - Keep it under 280 characters
-- Be engaging and add value to the conversation
-- Use a friendly, professional tone
-- Don't be overly promotional
-- Make it feel natural and human-like
-- Add relevant insights or questions
-- Use emojis sparingly and appropriately
+- Be genuinely positive and supportive
+- Sound natural and conversational, not robotic
+- Add value to the conversation with insights or questions
+- Use a friendly, engaging tone
+- NO hashtags whatsoever
+- NO promotional content
+- Make it feel like a real person is responding
+- If there's an image, acknowledge it naturally in your response
+- Be specific to the content, not generic
 
 Generate ONLY the reply text, no quotes or explanations.`;
 
@@ -310,40 +348,82 @@ Generate ONLY the reply text, no quotes or explanations.`;
         maxLength: 280
       });
 
-      return aiResult.text;
+      // Clean up the reply to ensure no hashtags
+      let reply = aiResult.text.replace(/#\w+/g, '').trim();
+      
+      // Ensure it's not too generic
+      if (this.isGenericReply(reply)) {
+        reply = await this.generateFallbackReply(tweet.text, accountHandle);
+      }
+
+      return reply;
     } catch (error) {
-      logger.error('Failed to generate reply:', error.message);
+      logger.error('Failed to generate contextual reply:', error.message);
       
-      // Fallback replies if AI fails
-      const fallbackReplies = [
-        'Great insights! Thanks for sharing 👍',
-        'Interesting perspective! Would love to hear more thoughts on this.',
-        'This is really valuable. Thanks for the update!',
-        'Appreciate you sharing this! 🙏',
-        'Thanks for keeping us informed about this!'
-      ];
-      
-      return fallbackReplies[Math.floor(Math.random() * fallbackReplies.length)];
+      // Fallback to contextual replies without AI
+      return this.generateFallbackReply(tweet.text, accountHandle);
     }
   }
 
-  isTweetRelevant(tweetText) {
-    const relevantKeywords = [
-      // AI/ML keywords
-      'ai', 'artificial intelligence', 'machine learning', 'ml', 'deep learning', 'neural network',
-      'gpt', 'llm', 'chatgpt', 'openai', 'gemini', 'claude', 'anthropic',
-      
-      // Web3/Crypto keywords
-      'web3', 'blockchain', 'crypto', 'cryptocurrency', 'bitcoin', 'ethereum', 'defi',
-      'nft', 'dao', 'smart contract', 'solidity', 'metamask',
-      
-      // Tech keywords
-      'tech', 'technology', 'startup', 'innovation', 'development', 'coding', 'programming',
-      'software', 'app', 'api', 'cloud', 'saas', 'automation', 'data science'
-    ];
-
+  generateFallbackReply(tweetText, accountHandle) {
+    // Analyze tweet content to provide contextual fallbacks
     const text = tweetText.toLowerCase();
-    return relevantKeywords.some(keyword => text.includes(keyword));
+    
+    if (text.includes('ai') || text.includes('artificial intelligence') || text.includes('ml') || text.includes('machine learning')) {
+      const aiReplies = [
+        'This is fascinating! AI development is moving so fast these days.',
+        'Really insightful perspective on AI. Thanks for sharing this!',
+        'The AI landscape is evolving rapidly. Great point!',
+        'Interesting take on AI development. Would love to hear more thoughts on this.',
+        'This AI trend is definitely worth watching. Thanks for the update!'
+      ];
+      return aiReplies[Math.floor(Math.random() * aiReplies.length)];
+    }
+    
+    if (text.includes('blockchain') || text.includes('crypto') || text.includes('web3') || text.includes('bitcoin') || text.includes('ethereum')) {
+      const cryptoReplies = [
+        'The blockchain space is always evolving. Thanks for sharing!',
+        'Interesting developments in the crypto world. Great insight!',
+        'Web3 innovations keep surprising us. Appreciate the update!',
+        'The crypto landscape is fascinating. Thanks for keeping us informed!',
+        'Blockchain technology continues to amaze. Great post!'
+      ];
+      return cryptoReplies[Math.floor(Math.random() * cryptoReplies.length)];
+    }
+    
+    if (text.includes('tech') || text.includes('technology') || text.includes('software') || text.includes('coding') || text.includes('programming')) {
+      const techReplies = [
+        'Great tech insights! Always learning something new from your posts.',
+        'The tech world never stops innovating. Thanks for sharing this!',
+        'Interesting perspective on technology trends. Much appreciated!',
+        'Technology keeps evolving at an incredible pace. Great update!',
+        'Love seeing these tech developments. Thanks for the information!'
+      ];
+      return techReplies[Math.floor(Math.random() * techReplies.length)];
+    }
+    
+    // Generic positive replies as last resort
+    const genericReplies = [
+      'Great insights! Thanks for sharing your thoughts on this.',
+      'This is really valuable information. Appreciate you posting it!',
+      'Interesting perspective! Would love to hear more about this topic.',
+      'Thanks for keeping us informed about this. Really helpful!',
+      'Appreciate you sharing this valuable content with everyone.'
+    ];
+    
+    return genericReplies[Math.floor(Math.random() * genericReplies.length)];
+  }
+
+  isGenericReply(reply) {
+    const genericPatterns = [
+      'great post', 'thanks for sharing', 'interesting', 'nice', 'good point',
+      'awesome', 'cool', 'amazing', 'fantastic', 'excellent'
+    ];
+    
+    const lowerReply = reply.toLowerCase();
+    return genericPatterns.some(pattern => 
+      lowerReply.includes(pattern) && lowerReply.length < 50
+    );
   }
 
   getNextCheckTime(preferences) {
