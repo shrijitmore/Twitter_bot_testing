@@ -857,9 +857,9 @@
           .then(data => {
             if (data.success) {
               const prefs = data.data;
-              document.getElementById('maxAccountsInput').value = prefs.max_accounts_per_cycle || 3;
-              document.getElementById('checkFrequencyInput').value = prefs.check_frequency_minutes || 15;
-              document.getElementById('dailyReplyLimitInput').value = prefs.daily_reply_limit || 8;
+              document.getElementById('maxAccountsInput').value = prefs.max_accounts_per_cycle || 2;
+              document.getElementById('checkFrequencyInput').value = prefs.check_frequency_minutes || 240;
+              document.getElementById('dailyReplyLimitInput').value = prefs.daily_reply_limit || 5;
               document.getElementById('testingModeInput').checked = prefs.is_testing_mode || false;
             }
           });
