@@ -235,3 +235,15 @@
 {"level":"error","message":"Failed to get target accounts:","service":"twitter-bot","timestamp":"2025-09-08T06:10:22.473Z"}
 {"level":"error","message":"Failed to get target accounts:","service":"twitter-bot","timestamp":"2025-09-08T06:10:42.813Z"}
 {"level":"error","message":"Failed to get target accounts:","service":"twitter-bot","timestamp":"2025-09-08T06:11:02.294Z"}
+{"level":"error","message":"Failed to fetch tweets for @OpenAI:","service":"twitter-bot","timestamp":"2025-09-08T07:21:50.683Z"}
+{"level":"error","message":"Failed to update bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T07:24:37.725Z"}
+{"level":"error","message":"Failed to update bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T07:24:37.725Z"}
+{"level":"error","message":"Failed to fetch tweets for @OpenAI:","service":"twitter-bot","timestamp":"2025-09-08T07:24:41.451Z"}
+{"level":"error","message":"Failed to update bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T07:27:48.349Z"}
+{"level":"error","message":"Failed to update bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T07:27:48.349Z"}
+{"level":"error","message":"Failed to fetch tweets for @OpenAI:","service":"twitter-bot","timestamp":"2025-09-08T07:36:16.067Z"}
+{"level":"error","message":"Failed to fetch tweets for @elonmusk:","service":"twitter-bot","timestamp":"2025-09-08T07:36:19.050Z"}
+{"level":"error","message":"Failed to fetch tweets for @OpenAI:","service":"twitter-bot","timestamp":"2025-09-08T07:51:26.397Z"}
+{"level":"error","message":"Failed to fetch tweets for @elonmusk:","service":"twitter-bot","timestamp":"2025-09-08T07:51:28.795Z"}
+{"level":"error","message":"Failed to fetch tweets for @OpenAI:","service":"twitter-bot","timestamp":"2025-09-08T08:06:36.829Z"}
+{"level":"error","message":"Failed to fetch tweets for @elonmusk:","service":"twitter-bot","timestamp":"2025-09-08T08:06:39.793Z"}

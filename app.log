@@ -751,3 +751,88 @@
 {"level":"info","message":"Returning demo data for target accounts","service":"twitter-bot","timestamp":"2025-09-08T06:12:35.497Z"}
 {"level":"info","message":"Getting all target accounts, demo mode:","service":"twitter-bot","timestamp":"2025-09-08T06:12:45.224Z"}
 {"level":"info","message":"Returning demo data for target accounts","service":"twitter-bot","timestamp":"2025-09-08T06:12:45.224Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-08T07:15:04.148Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-08T07:15:04.150Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-08T07:15:04.150Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-08T07:15:04.150Z"}
+{"level":"info","message":"✅ Connected to Redis","service":"twitter-bot","timestamp":"2025-09-08T07:15:04.221Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-08T07:15:05.395Z"}
+{"level":"info","message":"Starting reply automation scheduler...","service":"twitter-bot","timestamp":"2025-09-08T07:15:09.153Z"}
+{"level":"info","message":"🤖 Reply automation service started","service":"twitter-bot","timestamp":"2025-09-08T07:15:09.154Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-08T07:17:09.839Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-08T07:17:09.841Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-08T07:17:09.841Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-08T07:17:09.842Z"}
+{"level":"info","message":"✅ Connected to Redis","service":"twitter-bot","timestamp":"2025-09-08T07:17:09.892Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-08T07:17:10.846Z"}
+{"level":"info","message":"Starting reply automation scheduler...","service":"twitter-bot","timestamp":"2025-09-08T07:17:14.843Z"}
+{"level":"info","message":"🤖 Reply automation service started","service":"twitter-bot","timestamp":"2025-09-08T07:17:14.844Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully...","service":"twitter-bot","timestamp":"2025-09-08T07:20:59.211Z"}
+{"level":"info","message":"SIGTERM received, shutting down gracefully...","service":"twitter-bot","timestamp":"2025-09-08T07:20:59.211Z"}
+{"level":"info","message":"Shutting down tweet processor...","service":"twitter-bot","timestamp":"2025-09-08T07:20:59.211Z"}
+{"level":"info","message":"🚀 Twitter Bot server running on port 8080","service":"twitter-bot","timestamp":"2025-09-08T07:21:06.125Z"}
+{"level":"info","message":"Environment: development","service":"twitter-bot","timestamp":"2025-09-08T07:21:06.128Z"}
+{"level":"info","message":"Mode: PRODUCTION","service":"twitter-bot","timestamp":"2025-09-08T07:21:06.128Z"}
+{"level":"info","message":"Health check: http://localhost:8080/health","service":"twitter-bot","timestamp":"2025-09-08T07:21:06.128Z"}
+{"level":"info","message":"✅ Connected to Redis","service":"twitter-bot","timestamp":"2025-09-08T07:21:06.178Z"}
+{"level":"info","message":"Database cleanup completed","service":"twitter-bot","timestamp":"2025-09-08T07:21:07.309Z"}
+{"level":"info","message":"Starting reply automation scheduler...","service":"twitter-bot","timestamp":"2025-09-08T07:21:11.132Z"}
+{"level":"info","message":"🤖 Reply automation service started","service":"twitter-bot","timestamp":"2025-09-08T07:21:11.133Z"}
+{"level":"info","message":"Getting all target accounts, demo mode:","service":"twitter-bot","timestamp":"2025-09-08T07:21:26.774Z"}
+{"level":"info","message":"Target account added:","service":"twitter-bot","timestamp":"2025-09-08T07:21:41.494Z"}
+{"level":"info","message":"Target account added:","service":"twitter-bot","timestamp":"2025-09-08T07:21:41.495Z"}
+{"level":"info","message":"Starting reply automation check...","service":"twitter-bot","timestamp":"2025-09-08T07:21:46.667Z"}
+{"level":"info","message":"Checking 1 target accounts for new tweets...","service":"twitter-bot","timestamp":"2025-09-08T07:21:49.544Z"}
+{"level":"info","message":"Checking account: @OpenAI","service":"twitter-bot","timestamp":"2025-09-08T07:21:49.545Z"}
+{"level":"error","message":"Failed to fetch tweets for @OpenAI:","service":"twitter-bot","timestamp":"2025-09-08T07:21:50.683Z"}
+{"level":"info","message":"No recent tweets found for @OpenAI","service":"twitter-bot","timestamp":"2025-09-08T07:21:50.683Z"}
+{"accounts_checked":1,"daily_limit":8,"level":"info","message":"Reply automation completed: Reply automation completed","next_check":"2025-09-08T07:36:53.024Z","replies_sent":0,"results":[{"account":"OpenAI","replies_sent":0,"status":"processed"}],"service":"twitter-bot","timestamp":"2025-09-08T07:21:53.024Z","today_total_replies":0}
+{"accounts_checked":1,"daily_limit":8,"level":"info","message":"Manual reply check triggered: Reply automation completed","next_check":"2025-09-08T07:36:53.024Z","replies_sent":0,"results":[{"account":"OpenAI","replies_sent":0,"status":"processed"}],"service":"twitter-bot","timestamp":"2025-09-08T07:21:53.024Z","today_total_replies":0}
+{"level":"info","message":"Getting all target accounts, demo mode:","service":"twitter-bot","timestamp":"2025-09-08T07:22:05.241Z"}
+{"level":"info","limit":17,"message":"Rate limit status updated:","remaining":17,"resetTime":"2025-09-09T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-08T07:22:05.244Z"}
+{"level":"info","message":"Getting all target accounts, demo mode:","service":"twitter-bot","timestamp":"2025-09-08T07:22:15.231Z"}
+{"level":"info","message":"Getting all target accounts, demo mode:","service":"twitter-bot","timestamp":"2025-09-08T07:22:26.581Z"}
+{"level":"info","message":"Getting all target accounts, demo mode:","service":"twitter-bot","timestamp":"2025-09-08T07:22:38.418Z"}
+{"level":"info","message":"Getting all target accounts, demo mode:","service":"twitter-bot","timestamp":"2025-09-08T07:24:35.547Z"}
+{"level":"error","message":"Failed to update bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T07:24:37.725Z"}
+{"level":"error","message":"Failed to update bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T07:24:37.725Z"}
+{"level":"info","message":"Starting reply automation check...","service":"twitter-bot","timestamp":"2025-09-08T07:24:38.456Z"}
+{"level":"info","message":"Checking 1 target accounts for new tweets...","service":"twitter-bot","timestamp":"2025-09-08T07:24:40.423Z"}
+{"level":"info","message":"Checking account: @OpenAI","service":"twitter-bot","timestamp":"2025-09-08T07:24:40.423Z"}
+{"level":"error","message":"Failed to fetch tweets for @OpenAI:","service":"twitter-bot","timestamp":"2025-09-08T07:24:41.451Z"}
+{"level":"info","message":"No recent tweets found for @OpenAI","service":"twitter-bot","timestamp":"2025-09-08T07:24:41.452Z"}
+{"accounts_checked":1,"daily_limit":8,"level":"info","message":"Reply automation completed: Reply automation completed","next_check":"2025-09-08T07:39:43.749Z","replies_sent":0,"results":[{"account":"OpenAI","replies_sent":0,"status":"processed"}],"service":"twitter-bot","timestamp":"2025-09-08T07:24:43.749Z","today_total_replies":0}
+{"accounts_checked":1,"daily_limit":8,"level":"info","message":"Manual reply check triggered: Reply automation completed","next_check":"2025-09-08T07:39:43.749Z","replies_sent":0,"results":[{"account":"OpenAI","replies_sent":0,"status":"processed"}],"service":"twitter-bot","timestamp":"2025-09-08T07:24:43.749Z","today_total_replies":0}
+{"level":"info","message":"Getting all target accounts, demo mode:","service":"twitter-bot","timestamp":"2025-09-08T07:27:05.566Z"}
+{"level":"error","message":"Failed to update bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T07:27:48.349Z"}
+{"level":"error","message":"Failed to update bot preferences:","service":"twitter-bot","timestamp":"2025-09-08T07:27:48.349Z"}
+{"level":"info","message":"Target account added:","service":"twitter-bot","timestamp":"2025-09-08T07:28:51.252Z"}
+{"level":"info","message":"Target account added:","service":"twitter-bot","timestamp":"2025-09-08T07:28:51.252Z"}
+{"level":"info","message":"Getting all target accounts, demo mode:","service":"twitter-bot","timestamp":"2025-09-08T07:28:57.958Z"}
+{"level":"info","message":"Starting reply automation check...","service":"twitter-bot","timestamp":"2025-09-08T07:36:11.980Z"}
+{"level":"info","message":"Checking 2 target accounts for new tweets...","service":"twitter-bot","timestamp":"2025-09-08T07:36:15.004Z"}
+{"level":"info","message":"Checking account: @OpenAI","service":"twitter-bot","timestamp":"2025-09-08T07:36:15.004Z"}
+{"level":"error","message":"Failed to fetch tweets for @OpenAI:","service":"twitter-bot","timestamp":"2025-09-08T07:36:16.067Z"}
+{"level":"info","message":"No recent tweets found for @OpenAI","service":"twitter-bot","timestamp":"2025-09-08T07:36:16.067Z"}
+{"level":"info","message":"Checking account: @elonmusk","service":"twitter-bot","timestamp":"2025-09-08T07:36:18.067Z"}
+{"level":"error","message":"Failed to fetch tweets for @elonmusk:","service":"twitter-bot","timestamp":"2025-09-08T07:36:19.050Z"}
+{"level":"info","message":"No recent tweets found for @elonmusk","service":"twitter-bot","timestamp":"2025-09-08T07:36:19.050Z"}
+{"accounts_checked":2,"daily_limit":8,"level":"info","message":"Reply automation completed: Reply automation completed","next_check":"2025-09-08T07:51:21.380Z","replies_sent":0,"results":[{"account":"OpenAI","replies_sent":0,"status":"processed"},{"account":"elonmusk","replies_sent":0,"status":"processed"}],"service":"twitter-bot","timestamp":"2025-09-08T07:36:21.380Z","today_total_replies":0}
+{"level":"info","message":"Starting reply automation check...","service":"twitter-bot","timestamp":"2025-09-08T07:51:22.396Z"}
+{"level":"info","message":"Checking 2 target accounts for new tweets...","service":"twitter-bot","timestamp":"2025-09-08T07:51:25.343Z"}
+{"level":"info","message":"Checking account: @OpenAI","service":"twitter-bot","timestamp":"2025-09-08T07:51:25.343Z"}
+{"level":"error","message":"Failed to fetch tweets for @OpenAI:","service":"twitter-bot","timestamp":"2025-09-08T07:51:26.397Z"}
+{"level":"info","message":"No recent tweets found for @OpenAI","service":"twitter-bot","timestamp":"2025-09-08T07:51:26.398Z"}
+{"level":"info","message":"Checking account: @elonmusk","service":"twitter-bot","timestamp":"2025-09-08T07:51:28.397Z"}
+{"level":"error","message":"Failed to fetch tweets for @elonmusk:","service":"twitter-bot","timestamp":"2025-09-08T07:51:28.795Z"}
+{"level":"info","message":"No recent tweets found for @elonmusk","service":"twitter-bot","timestamp":"2025-09-08T07:51:28.796Z"}
+{"accounts_checked":2,"daily_limit":8,"level":"info","message":"Reply automation completed: Reply automation completed","next_check":"2025-09-08T08:06:31.723Z","replies_sent":0,"results":[{"account":"OpenAI","replies_sent":0,"status":"processed"},{"account":"elonmusk","replies_sent":0,"status":"processed"}],"service":"twitter-bot","timestamp":"2025-09-08T07:51:31.723Z","today_total_replies":0}
+{"level":"info","message":"Starting reply automation check...","service":"twitter-bot","timestamp":"2025-09-08T08:06:32.616Z"}
+{"level":"info","message":"Checking 2 target accounts for new tweets...","service":"twitter-bot","timestamp":"2025-09-08T08:06:35.785Z"}
+{"level":"info","message":"Checking account: @OpenAI","service":"twitter-bot","timestamp":"2025-09-08T08:06:35.786Z"}
+{"level":"error","message":"Failed to fetch tweets for @OpenAI:","service":"twitter-bot","timestamp":"2025-09-08T08:06:36.829Z"}
+{"level":"info","message":"No recent tweets found for @OpenAI","service":"twitter-bot","timestamp":"2025-09-08T08:06:36.829Z"}
+{"level":"info","message":"Checking account: @elonmusk","service":"twitter-bot","timestamp":"2025-09-08T08:06:38.830Z"}
+{"level":"error","message":"Failed to fetch tweets for @elonmusk:","service":"twitter-bot","timestamp":"2025-09-08T08:06:39.793Z"}
+{"level":"info","message":"No recent tweets found for @elonmusk","service":"twitter-bot","timestamp":"2025-09-08T08:06:39.793Z"}
+{"accounts_checked":2,"daily_limit":8,"level":"info","message":"Reply automation completed: Reply automation completed","next_check":"2025-09-08T08:21:42.087Z","replies_sent":0,"results":[{"account":"OpenAI","replies_sent":0,"status":"processed"},{"account":"elonmusk","replies_sent":0,"status":"processed"}],"service":"twitter-bot","timestamp":"2025-09-08T08:06:42.087Z","today_total_replies":0}
