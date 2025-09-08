@@ -247,3 +247,20 @@
 {"level":"error","message":"Failed to fetch tweets for @elonmusk:","service":"twitter-bot","timestamp":"2025-09-08T07:51:28.795Z"}
 {"level":"error","message":"Failed to fetch tweets for @OpenAI:","service":"twitter-bot","timestamp":"2025-09-08T08:06:36.829Z"}
 {"level":"error","message":"Failed to fetch tweets for @elonmusk:","service":"twitter-bot","timestamp":"2025-09-08T08:06:39.793Z"}
+{"level":"error","message":"Failed to generate AI tweet:","service":"twitter-bot","timestamp":"2025-09-08T11:29:01.853Z"}
+{"level":"error","message":"AI tweet generation failed:","service":"twitter-bot","timestamp":"2025-09-08T11:29:01.853Z"}
+{"level":"error","message":"Failed to fetch tweets for @OpenAI:","service":"twitter-bot","timestamp":"2025-09-08T11:31:48.443Z"}
+{"level":"error","message":"Failed to fetch tweets for @OpenAI:","service":"twitter-bot","timestamp":"2025-09-08T11:36:25.640Z"}
+{"level":"error","message":"Failed to fetch tweets for @elonmusk:","service":"twitter-bot","timestamp":"2025-09-08T11:36:28.075Z"}
+{"level":"error","message":"Failed to post tweet:","service":"twitter-bot","timestamp":"2025-09-08T11:38:30.339Z"}
+{"code":400,"keys":["error","type","code","headers","rateLimit","data"],"level":"error","message":"Error details: Request failed with code 400 - Invalid Request: One or more parameters to your request was invalid. (see https://api.twitter.com/2/problems/invalid-request)","service":"twitter-bot","timestamp":"2025-09-08T11:38:30.340Z","type":"object"}
+{"level":"error","message":"Demo: Failed to post reply: Twitter API error: Request failed with code 400 - Invalid Request: One or more parameters to your request was invalid. (see https://api.twitter.com/2/problems/invalid-request)","service":"twitter-bot","timestamp":"2025-09-08T11:38:30.340Z"}
+{"level":"error","message":"Failed to post tweet:","service":"twitter-bot","timestamp":"2025-09-08T11:38:37.421Z"}
+{"code":400,"keys":["error","type","code","headers","rateLimit","data"],"level":"error","message":"Error details: Request failed with code 400 - Invalid Request: One or more parameters to your request was invalid. (see https://api.twitter.com/2/problems/invalid-request)","service":"twitter-bot","timestamp":"2025-09-08T11:38:37.422Z","type":"object"}
+{"level":"error","message":"Demo: Failed to post reply: Twitter API error: Request failed with code 400 - Invalid Request: One or more parameters to your request was invalid. (see https://api.twitter.com/2/problems/invalid-request)","service":"twitter-bot","timestamp":"2025-09-08T11:38:37.422Z"}
+{"level":"error","message":"Failed to post tweet:","service":"twitter-bot","timestamp":"2025-09-08T11:38:47.175Z"}
+{"code":400,"keys":["error","type","code","headers","rateLimit","data"],"level":"error","message":"Error details: Request failed with code 400 - Invalid Request: One or more parameters to your request was invalid. (see https://api.twitter.com/2/problems/invalid-request)","service":"twitter-bot","timestamp":"2025-09-08T11:38:47.176Z","type":"object"}
+{"level":"error","message":"Demo: Failed to post reply: Twitter API error: Request failed with code 400 - Invalid Request: One or more parameters to your request was invalid. (see https://api.twitter.com/2/problems/invalid-request)","service":"twitter-bot","timestamp":"2025-09-08T11:38:47.176Z"}
+{"level":"error","message":"Failed to post tweet:","service":"twitter-bot","timestamp":"2025-09-08T11:38:53.629Z"}
+{"code":400,"keys":["error","type","code","headers","rateLimit","data"],"level":"error","message":"Error details: Request failed with code 400 - Invalid Request: One or more parameters to your request was invalid. (see https://api.twitter.com/2/problems/invalid-request)","service":"twitter-bot","timestamp":"2025-09-08T11:38:53.630Z","type":"object"}
+{"level":"error","message":"Demo: Failed to post reply: Twitter API error: Request failed with code 400 - Invalid Request: One or more parameters to your request was invalid. (see https://api.twitter.com/2/problems/invalid-request)","service":"twitter-bot","timestamp":"2025-09-08T11:38:53.630Z"}

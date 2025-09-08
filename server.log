@@ -1,73 +1,73 @@
-
-> twitterbot@1.0.0 start
-> node index.js
-
-[dotenv@17.2.1] injecting env (14) from .env -- tip: 📡 auto-backup env with Radar: https://dotenvx.com/radar
-[dotenv@17.2.1] injecting env (0) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
-[dotenv@17.2.1] injecting env (0) from .env -- tip: 📡 observe env with Radar: https://dotenvx.com/radar
-[32minfo[39m: 🚀 Twitter Bot server running on port 8080 {"service":"twitter-bot","timestamp":"2025-09-08T07:21:06.125Z"}
-[32minfo[39m: Environment: development {"service":"twitter-bot","timestamp":"2025-09-08T07:21:06.128Z"}
-[32minfo[39m: Mode: PRODUCTION {"service":"twitter-bot","timestamp":"2025-09-08T07:21:06.128Z"}
-[32minfo[39m: Health check: http://localhost:8080/health {"service":"twitter-bot","timestamp":"2025-09-08T07:21:06.128Z"}
-[32minfo[39m: ✅ Connected to Redis {"service":"twitter-bot","timestamp":"2025-09-08T07:21:06.178Z"}
-[32minfo[39m: Database cleanup completed {"service":"twitter-bot","timestamp":"2025-09-08T07:21:07.309Z"}
-[32minfo[39m: Starting reply automation scheduler... {"service":"twitter-bot","timestamp":"2025-09-08T07:21:11.132Z"}
-[32minfo[39m: 🤖 Reply automation service started {"service":"twitter-bot","timestamp":"2025-09-08T07:21:11.133Z"}
-[32minfo[39m: Getting all target accounts, demo mode: {"service":"twitter-bot","timestamp":"2025-09-08T07:21:26.774Z"}
-[32minfo[39m: Target account added: {"service":"twitter-bot","timestamp":"2025-09-08T07:21:41.494Z"}
-[32minfo[39m: Target account added: {"service":"twitter-bot","timestamp":"2025-09-08T07:21:41.495Z"}
-[32minfo[39m: Starting reply automation check... {"service":"twitter-bot","timestamp":"2025-09-08T07:21:46.667Z"}
-[32minfo[39m: Checking 1 target accounts for new tweets... {"service":"twitter-bot","timestamp":"2025-09-08T07:21:49.544Z"}
-[32minfo[39m: Checking account: @OpenAI {"service":"twitter-bot","timestamp":"2025-09-08T07:21:49.545Z"}
-[31merror[39m: Failed to fetch tweets for @OpenAI: {"service":"twitter-bot","timestamp":"2025-09-08T07:21:50.683Z"}
-[32minfo[39m: No recent tweets found for @OpenAI {"service":"twitter-bot","timestamp":"2025-09-08T07:21:50.683Z"}
-[32minfo[39m: Reply automation completed: Reply automation completed {"accounts_checked":1,"daily_limit":8,"next_check":"2025-09-08T07:36:53.024Z","replies_sent":0,"results":[{"account":"OpenAI","replies_sent":0,"status":"processed"}],"service":"twitter-bot","timestamp":"2025-09-08T07:21:53.024Z","today_total_replies":0}
-[32minfo[39m: Manual reply check triggered: Reply automation completed {"accounts_checked":1,"daily_limit":8,"next_check":"2025-09-08T07:36:53.024Z","replies_sent":0,"results":[{"account":"OpenAI","replies_sent":0,"status":"processed"}],"service":"twitter-bot","timestamp":"2025-09-08T07:21:53.024Z","today_total_replies":0}
-[32minfo[39m: Getting all target accounts, demo mode: {"service":"twitter-bot","timestamp":"2025-09-08T07:22:05.241Z"}
-[32minfo[39m: Rate limit status updated: {"limit":17,"remaining":17,"resetTime":"2025-09-09T00:00:00.000Z","service":"twitter-bot","timestamp":"2025-09-08T07:22:05.244Z"}
-[32minfo[39m: Getting all target accounts, demo mode: {"service":"twitter-bot","timestamp":"2025-09-08T07:22:15.231Z"}
-[32minfo[39m: Getting all target accounts, demo mode: {"service":"twitter-bot","timestamp":"2025-09-08T07:22:26.581Z"}
-[32minfo[39m: Getting all target accounts, demo mode: {"service":"twitter-bot","timestamp":"2025-09-08T07:22:38.418Z"}
-[32minfo[39m: Getting all target accounts, demo mode: {"service":"twitter-bot","timestamp":"2025-09-08T07:24:35.547Z"}
-[31merror[39m: Failed to update bot preferences: {"service":"twitter-bot","timestamp":"2025-09-08T07:24:37.725Z"}
-[31merror[39m: Failed to update bot preferences: {"service":"twitter-bot","timestamp":"2025-09-08T07:24:37.725Z"}
-[32minfo[39m: Starting reply automation check... {"service":"twitter-bot","timestamp":"2025-09-08T07:24:38.456Z"}
-[32minfo[39m: Checking 1 target accounts for new tweets... {"service":"twitter-bot","timestamp":"2025-09-08T07:24:40.423Z"}
-[32minfo[39m: Checking account: @OpenAI {"service":"twitter-bot","timestamp":"2025-09-08T07:24:40.423Z"}
-[31merror[39m: Failed to fetch tweets for @OpenAI: {"service":"twitter-bot","timestamp":"2025-09-08T07:24:41.451Z"}
-[32minfo[39m: No recent tweets found for @OpenAI {"service":"twitter-bot","timestamp":"2025-09-08T07:24:41.452Z"}
-[32minfo[39m: Reply automation completed: Reply automation completed {"accounts_checked":1,"daily_limit":8,"next_check":"2025-09-08T07:39:43.749Z","replies_sent":0,"results":[{"account":"OpenAI","replies_sent":0,"status":"processed"}],"service":"twitter-bot","timestamp":"2025-09-08T07:24:43.749Z","today_total_replies":0}
-[32minfo[39m: Manual reply check triggered: Reply automation completed {"accounts_checked":1,"daily_limit":8,"next_check":"2025-09-08T07:39:43.749Z","replies_sent":0,"results":[{"account":"OpenAI","replies_sent":0,"status":"processed"}],"service":"twitter-bot","timestamp":"2025-09-08T07:24:43.749Z","today_total_replies":0}
-[32minfo[39m: Getting all target accounts, demo mode: {"service":"twitter-bot","timestamp":"2025-09-08T07:27:05.566Z"}
-[31merror[39m: Failed to update bot preferences: {"service":"twitter-bot","timestamp":"2025-09-08T07:27:48.349Z"}
-[31merror[39m: Failed to update bot preferences: {"service":"twitter-bot","timestamp":"2025-09-08T07:27:48.349Z"}
-[32minfo[39m: Target account added: {"service":"twitter-bot","timestamp":"2025-09-08T07:28:51.252Z"}
-[32minfo[39m: Target account added: {"service":"twitter-bot","timestamp":"2025-09-08T07:28:51.252Z"}
-[32minfo[39m: Getting all target accounts, demo mode: {"service":"twitter-bot","timestamp":"2025-09-08T07:28:57.958Z"}
-[32minfo[39m: Starting reply automation check... {"service":"twitter-bot","timestamp":"2025-09-08T07:36:11.980Z"}
-[32minfo[39m: Checking 2 target accounts for new tweets... {"service":"twitter-bot","timestamp":"2025-09-08T07:36:15.004Z"}
-[32minfo[39m: Checking account: @OpenAI {"service":"twitter-bot","timestamp":"2025-09-08T07:36:15.004Z"}
-[31merror[39m: Failed to fetch tweets for @OpenAI: {"service":"twitter-bot","timestamp":"2025-09-08T07:36:16.067Z"}
-[32minfo[39m: No recent tweets found for @OpenAI {"service":"twitter-bot","timestamp":"2025-09-08T07:36:16.067Z"}
-[32minfo[39m: Checking account: @elonmusk {"service":"twitter-bot","timestamp":"2025-09-08T07:36:18.067Z"}
-[31merror[39m: Failed to fetch tweets for @elonmusk: {"service":"twitter-bot","timestamp":"2025-09-08T07:36:19.050Z"}
-[32minfo[39m: No recent tweets found for @elonmusk {"service":"twitter-bot","timestamp":"2025-09-08T07:36:19.050Z"}
-[32minfo[39m: Reply automation completed: Reply automation completed {"accounts_checked":2,"daily_limit":8,"next_check":"2025-09-08T07:51:21.380Z","replies_sent":0,"results":[{"account":"OpenAI","replies_sent":0,"status":"processed"},{"account":"elonmusk","replies_sent":0,"status":"processed"}],"service":"twitter-bot","timestamp":"2025-09-08T07:36:21.380Z","today_total_replies":0}
-[32minfo[39m: Starting reply automation check... {"service":"twitter-bot","timestamp":"2025-09-08T07:51:22.396Z"}
-[32minfo[39m: Checking 2 target accounts for new tweets... {"service":"twitter-bot","timestamp":"2025-09-08T07:51:25.343Z"}
-[32minfo[39m: Checking account: @OpenAI {"service":"twitter-bot","timestamp":"2025-09-08T07:51:25.343Z"}
-[31merror[39m: Failed to fetch tweets for @OpenAI: {"service":"twitter-bot","timestamp":"2025-09-08T07:51:26.397Z"}
-[32minfo[39m: No recent tweets found for @OpenAI {"service":"twitter-bot","timestamp":"2025-09-08T07:51:26.398Z"}
-[32minfo[39m: Checking account: @elonmusk {"service":"twitter-bot","timestamp":"2025-09-08T07:51:28.397Z"}
-[31merror[39m: Failed to fetch tweets for @elonmusk: {"service":"twitter-bot","timestamp":"2025-09-08T07:51:28.795Z"}
-[32minfo[39m: No recent tweets found for @elonmusk {"service":"twitter-bot","timestamp":"2025-09-08T07:51:28.796Z"}
-[32minfo[39m: Reply automation completed: Reply automation completed {"accounts_checked":2,"daily_limit":8,"next_check":"2025-09-08T08:06:31.723Z","replies_sent":0,"results":[{"account":"OpenAI","replies_sent":0,"status":"processed"},{"account":"elonmusk","replies_sent":0,"status":"processed"}],"service":"twitter-bot","timestamp":"2025-09-08T07:51:31.723Z","today_total_replies":0}
-[32minfo[39m: Starting reply automation check... {"service":"twitter-bot","timestamp":"2025-09-08T08:06:32.616Z"}
-[32minfo[39m: Checking 2 target accounts for new tweets... {"service":"twitter-bot","timestamp":"2025-09-08T08:06:35.785Z"}
-[32minfo[39m: Checking account: @OpenAI {"service":"twitter-bot","timestamp":"2025-09-08T08:06:35.786Z"}
-[31merror[39m: Failed to fetch tweets for @OpenAI: {"service":"twitter-bot","timestamp":"2025-09-08T08:06:36.829Z"}
-[32minfo[39m: No recent tweets found for @OpenAI {"service":"twitter-bot","timestamp":"2025-09-08T08:06:36.829Z"}
-[32minfo[39m: Checking account: @elonmusk {"service":"twitter-bot","timestamp":"2025-09-08T08:06:38.830Z"}
-[31merror[39m: Failed to fetch tweets for @elonmusk: {"service":"twitter-bot","timestamp":"2025-09-08T08:06:39.793Z"}
-[32minfo[39m: No recent tweets found for @elonmusk {"service":"twitter-bot","timestamp":"2025-09-08T08:06:39.793Z"}
-[32minfo[39m: Reply automation completed: Reply automation completed {"accounts_checked":2,"daily_limit":8,"next_check":"2025-09-08T08:21:42.087Z","replies_sent":0,"results":[{"account":"OpenAI","replies_sent":0,"status":"processed"},{"account":"elonmusk","replies_sent":0,"status":"processed"}],"service":"twitter-bot","timestamp":"2025-09-08T08:06:42.087Z","today_total_replies":0}
+[dotenv@17.2.1] injecting env (20) from .env -- tip: 📡 auto-backup env with Radar: https://dotenvx.com/radar
+[dotenv@17.2.1] injecting env (0) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+[dotenv@17.2.1] injecting env (0) from .env -- tip: 📡 auto-backup env with Radar: https://dotenvx.com/radar
+[32minfo[39m: 🚀 Twitter Bot server running on port 8080 {"service":"twitter-bot","timestamp":"2025-09-08T11:38:06.358Z"}
+[32minfo[39m: Environment: production {"service":"twitter-bot","timestamp":"2025-09-08T11:38:06.360Z"}
+[32minfo[39m: Mode: PRODUCTION {"service":"twitter-bot","timestamp":"2025-09-08T11:38:06.361Z"}
+[32minfo[39m: Health check: http://localhost:8080/health {"service":"twitter-bot","timestamp":"2025-09-08T11:38:06.361Z"}
+[32minfo[39m: ✅ Connected to Redis {"service":"twitter-bot","timestamp":"2025-09-08T11:38:06.425Z"}
+[32minfo[39m: Database cleanup completed {"service":"twitter-bot","timestamp":"2025-09-08T11:38:07.477Z"}
+[32minfo[39m: Starting reply automation scheduler... {"service":"twitter-bot","timestamp":"2025-09-08T11:38:11.365Z"}
+[32minfo[39m: 🤖 Reply automation service started {"service":"twitter-bot","timestamp":"2025-09-08T11:38:11.367Z"}
+[32minfo[39m: Starting demo reply automation check... {"service":"twitter-bot","timestamp":"2025-09-08T11:38:21.229Z"}
+[32minfo[39m: Processing 2 target accounts with demo flow... {"service":"twitter-bot","timestamp":"2025-09-08T11:38:23.876Z"}
+[32minfo[39m: Demo processing account: @OpenAI {"service":"twitter-bot","timestamp":"2025-09-08T11:38:23.877Z"}
+[32minfo[39m: Demo: Processing 2 mock tweets for @OpenAI {"service":"twitter-bot","timestamp":"2025-09-08T11:38:24.825Z"}
+[32minfo[39m: Demo: Extracting content from tweet: "Excited to announce our latest breakthrough in AI ..." {"service":"twitter-bot","timestamp":"2025-09-08T11:38:25.735Z"}
+[32minfo[39m: Emergent AI tweet generated successfully: {"length":266,"prompt":"Generate a positive, human-like reply to this twee...","service":"twitter-bot","timestamp":"2025-09-08T11:38:30.175Z"}
+[32minfo[39m: Demo: AI generated reply: "This is incredible news! 🎉 The visualization in your photo is stunning, too! I’m curious about how these advances will integrate into everyday applications. Do you think we’ll see real-world impacts sooner than we expect? Excited to see where this journey takes us!" {"service":"twitter-bot","timestamp":"2025-09-08T11:38:30.175Z"}
+[31merror[39m: Failed to post tweet: {"service":"twitter-bot","timestamp":"2025-09-08T11:38:30.339Z"}
+[31merror[39m: Error details: Request failed with code 400 - Invalid Request: One or more parameters to your request was invalid. (see https://api.twitter.com/2/problems/invalid-request) {"code":400,"keys":["error","type","code","headers","rateLimit","data"],"service":"twitter-bot","timestamp":"2025-09-08T11:38:30.340Z","type":"object"}
+[31merror[39m: Demo: Failed to post reply: Twitter API error: Request failed with code 400 - Invalid Request: One or more parameters to your request was invalid. (see https://api.twitter.com/2/problems/invalid-request) {"service":"twitter-bot","timestamp":"2025-09-08T11:38:30.340Z"}
+[32minfo[39m: Tweet reply recorded: {"accountId":11,"replyTweetId":null,"service":"twitter-bot","targetTweetId":"demo-OpenAI-1757331504825-1","timestamp":"2025-09-08T11:38:31.249Z"}
+[32minfo[39m: Demo: Extracting content from tweet: "Just wrapped up an amazing conference on sustainab..." {"service":"twitter-bot","timestamp":"2025-09-08T11:38:33.093Z"}
+[32minfo[39m: Emergent AI tweet generated successfully: {"length":205,"prompt":"Generate a positive, human-like reply to this twee...","service":"twitter-bot","timestamp":"2025-09-08T11:38:37.291Z"}
+[32minfo[39m: Demo: AI generated reply: "Sounds like an incredible experience! 🌍✨ What were some of the standout ideas or technologies that caught your attention? I'm always eager to hear about innovative solutions that could reshape our future." {"service":"twitter-bot","timestamp":"2025-09-08T11:38:37.292Z"}
+[31merror[39m: Failed to post tweet: {"service":"twitter-bot","timestamp":"2025-09-08T11:38:37.421Z"}
+[31merror[39m: Error details: Request failed with code 400 - Invalid Request: One or more parameters to your request was invalid. (see https://api.twitter.com/2/problems/invalid-request) {"code":400,"keys":["error","type","code","headers","rateLimit","data"],"service":"twitter-bot","timestamp":"2025-09-08T11:38:37.422Z","type":"object"}
+[31merror[39m: Demo: Failed to post reply: Twitter API error: Request failed with code 400 - Invalid Request: One or more parameters to your request was invalid. (see https://api.twitter.com/2/problems/invalid-request) {"service":"twitter-bot","timestamp":"2025-09-08T11:38:37.422Z"}
+[32minfo[39m: Tweet reply recorded: {"accountId":11,"replyTweetId":null,"service":"twitter-bot","targetTweetId":"demo-OpenAI-1757331504825-2","timestamp":"2025-09-08T11:38:37.786Z"}
+[32minfo[39m: Demo: Completed processing for @OpenAI, sent 0 replies {"service":"twitter-bot","timestamp":"2025-09-08T11:38:38.787Z"}
+[32minfo[39m: Demo processing account: @elonmusk {"service":"twitter-bot","timestamp":"2025-09-08T11:38:40.790Z"}
+[32minfo[39m: Demo: Processing 2 mock tweets for @elonmusk {"service":"twitter-bot","timestamp":"2025-09-08T11:38:41.620Z"}
+[32minfo[39m: Demo: Extracting content from tweet: "Excited to announce our latest breakthrough in AI ..." {"service":"twitter-bot","timestamp":"2025-09-08T11:38:42.889Z"}
+[32minfo[39m: Emergent AI tweet generated successfully: {"length":229,"prompt":"Generate a positive, human-like reply to this twee...","service":"twitter-bot","timestamp":"2025-09-08T11:38:47.038Z"}
+[32minfo[39m: Demo: AI generated reply: "This is amazing! The visualization really captures the potential of AI. I’m curious, what areas do you think will benefit the most from these breakthroughs? It feels like we’re on the brink of something truly transformative! 🚀🤖" {"service":"twitter-bot","timestamp":"2025-09-08T11:38:47.039Z"}
+[31merror[39m: Failed to post tweet: {"service":"twitter-bot","timestamp":"2025-09-08T11:38:47.175Z"}
+[31merror[39m: Error details: Request failed with code 400 - Invalid Request: One or more parameters to your request was invalid. (see https://api.twitter.com/2/problems/invalid-request) {"code":400,"keys":["error","type","code","headers","rateLimit","data"],"service":"twitter-bot","timestamp":"2025-09-08T11:38:47.176Z","type":"object"}
+[31merror[39m: Demo: Failed to post reply: Twitter API error: Request failed with code 400 - Invalid Request: One or more parameters to your request was invalid. (see https://api.twitter.com/2/problems/invalid-request) {"service":"twitter-bot","timestamp":"2025-09-08T11:38:47.176Z"}
+[32minfo[39m: Tweet reply recorded: {"accountId":12,"replyTweetId":null,"service":"twitter-bot","targetTweetId":"demo-elonmusk-1757331521620-1","timestamp":"2025-09-08T11:38:48.064Z"}
+[32minfo[39m: Demo: Extracting content from tweet: "Just wrapped up an amazing conference on sustainab..." {"service":"twitter-bot","timestamp":"2025-09-08T11:38:49.360Z"}
+[32minfo[39m: Emergent AI tweet generated successfully: {"length":243,"prompt":"Generate a positive, human-like reply to this twee...","service":"twitter-bot","timestamp":"2025-09-08T11:38:53.494Z"}
+[32minfo[39m: Demo: AI generated reply: "It sounds like a fantastic experience! 🌱✨ I'm eager to hear about the most exciting innovations discussed. Do you think any particular technology stood out as having the potential to make a big impact soon? Your insights are always inspiring!" {"service":"twitter-bot","timestamp":"2025-09-08T11:38:53.495Z"}
+[31merror[39m: Failed to post tweet: {"service":"twitter-bot","timestamp":"2025-09-08T11:38:53.629Z"}
+[31merror[39m: Error details: Request failed with code 400 - Invalid Request: One or more parameters to your request was invalid. (see https://api.twitter.com/2/problems/invalid-request) {"code":400,"keys":["error","type","code","headers","rateLimit","data"],"service":"twitter-bot","timestamp":"2025-09-08T11:38:53.630Z","type":"object"}
+[31merror[39m: Demo: Failed to post reply: Twitter API error: Request failed with code 400 - Invalid Request: One or more parameters to your request was invalid. (see https://api.twitter.com/2/problems/invalid-request) {"service":"twitter-bot","timestamp":"2025-09-08T11:38:53.630Z"}
+[32minfo[39m: Tweet reply recorded: {"accountId":12,"replyTweetId":null,"service":"twitter-bot","targetTweetId":"demo-elonmusk-1757331521620-2","timestamp":"2025-09-08T11:38:54.458Z"}
+[32minfo[39m: Demo: Completed processing for @elonmusk, sent 0 replies {"service":"twitter-bot","timestamp":"2025-09-08T11:38:55.458Z"}
+[32minfo[39m: Demo reply automation completed: Demo reply automation completed {"accounts_checked":2,"daily_limit":8,"demo_mode":true,"next_check":"2025-09-08T23:38:58.230Z","replies_sent":0,"results":[{"account":"OpenAI","replies_sent":0,"status":"demo_processed"},{"account":"elonmusk","replies_sent":0,"status":"demo_processed"}],"service":"twitter-bot","timestamp":"2025-09-08T11:38:58.230Z","today_total_replies":0}
+[32minfo[39m: Demo reply check triggered: Demo reply automation completed {"accounts_checked":2,"daily_limit":8,"demo_mode":true,"next_check":"2025-09-08T23:38:58.230Z","replies_sent":0,"results":[{"account":"OpenAI","replies_sent":0,"status":"demo_processed"},{"account":"elonmusk","replies_sent":0,"status":"demo_processed"}],"service":"twitter-bot","timestamp":"2025-09-08T11:38:58.231Z","today_total_replies":0}
+[32minfo[39m: Bot preferences updated: {"is_testing_mode":true,"service":"twitter-bot","timestamp":"2025-09-08T11:39:18.554Z"}
+[32minfo[39m: Bot preferences updated: {"check_frequency_minutes":720,"created_at":"2025-09-08T06:50:05.029946+00:00","daily_reply_limit":8,"id":"035f6b68-a01f-4415-9e8c-f704d7e6deef","is_testing_mode":true,"max_accounts_per_cycle":2,"max_replies_per_tweet":1,"service":"twitter-bot","timestamp":"2025-09-08T11:39:18.555Z","updated_at":"2025-09-08T11:39:18.378005+00:00"}
+[32minfo[39m: Starting demo reply automation check... {"service":"twitter-bot","timestamp":"2025-09-08T11:39:24.165Z"}
+[32minfo[39m: Processing 2 target accounts with demo flow... {"service":"twitter-bot","timestamp":"2025-09-08T11:39:26.718Z"}
+[32minfo[39m: Demo processing account: @OpenAI {"service":"twitter-bot","timestamp":"2025-09-08T11:39:26.719Z"}
+[32minfo[39m: Demo: Processing 2 mock tweets for @OpenAI {"service":"twitter-bot","timestamp":"2025-09-08T11:39:27.488Z"}
+[32minfo[39m: Demo: Extracting content from tweet: "Excited to announce our latest breakthrough in AI ..." {"service":"twitter-bot","timestamp":"2025-09-08T11:39:28.335Z"}
+[32minfo[39m: Emergent AI tweet generated successfully: {"length":246,"prompt":"Generate a positive, human-like reply to this twee...","service":"twitter-bot","timestamp":"2025-09-08T11:39:32.299Z"}
+[32minfo[39m: Demo: AI generated reply: "Wow, this is fantastic news! The visualization really embodies the potential of AI! 🌟 I’m curious—what specific applications do you think will be the game changers in the near future? It’s so exciting to see how fast this technology is evolving!" {"service":"twitter-bot","timestamp":"2025-09-08T11:39:32.299Z"}
+[32minfo[39m: [DEMO TESTING MODE] Would reply to @OpenAI tweet "Excited to announce our latest breakthrough in AI ..." with: "Wow, this is fantastic news! The visualization really embodies the potential of AI! 🌟 I’m curious—what specific applications do you think will be the game changers in the near future? It’s so exciting to see how fast this technology is evolving!" {"service":"twitter-bot","timestamp":"2025-09-08T11:39:32.300Z"}
+[32minfo[39m: Tweet reply recorded: {"accountId":11,"replyTweetId":"demo-reply-1757331572300","service":"twitter-bot","targetTweetId":"demo-OpenAI-1757331567488-1","timestamp":"2025-09-08T11:39:32.665Z"}
+[32minfo[39m: Demo: Reached max replies per account (1) {"service":"twitter-bot","timestamp":"2025-09-08T11:39:32.665Z"}
+[32minfo[39m: Demo: Completed processing for @OpenAI, sent 1 replies {"service":"twitter-bot","timestamp":"2025-09-08T11:39:32.666Z"}
+[32minfo[39m: Demo processing account: @elonmusk {"service":"twitter-bot","timestamp":"2025-09-08T11:39:34.666Z"}
+[32minfo[39m: Demo: Processing 2 mock tweets for @elonmusk {"service":"twitter-bot","timestamp":"2025-09-08T11:39:35.590Z"}
+[32minfo[39m: Demo: Extracting content from tweet: "Excited to announce our latest breakthrough in AI ..." {"service":"twitter-bot","timestamp":"2025-09-08T11:39:35.957Z"}
+[32minfo[39m: Emergent AI tweet generated successfully: {"length":260,"prompt":"Generate a positive, human-like reply to this twee...","service":"twitter-bot","timestamp":"2025-09-08T11:39:39.786Z"}
+[32minfo[39m: Demo: AI generated reply: "This is so exciting! The visualization is absolutely captivating—it really shows the complexity and beauty of AI! 🌟 I'm curious, what specific breakthroughs do you think will have the most immediate impact on industries? Can’t wait to see where this leads us!" {"service":"twitter-bot","timestamp":"2025-09-08T11:39:39.787Z"}
+[32minfo[39m: [DEMO TESTING MODE] Would reply to @elonmusk tweet "Excited to announce our latest breakthrough in AI ..." with: "This is so exciting! The visualization is absolutely captivating—it really shows the complexity and beauty of AI! 🌟 I'm curious, what specific breakthroughs do you think will have the most immediate impact on industries? Can’t wait to see where this leads us!" {"service":"twitter-bot","timestamp":"2025-09-08T11:39:39.787Z"}
+[32minfo[39m: Tweet reply recorded: {"accountId":12,"replyTweetId":"demo-reply-1757331579787","service":"twitter-bot","targetTweetId":"demo-elonmusk-1757331575590-1","timestamp":"2025-09-08T11:39:40.616Z"}
+[32minfo[39m: Demo: Reached max replies per account (1) {"service":"twitter-bot","timestamp":"2025-09-08T11:39:40.616Z"}
+[32minfo[39m: Demo: Completed processing for @elonmusk, sent 1 replies {"service":"twitter-bot","timestamp":"2025-09-08T11:39:40.616Z"}
+[32minfo[39m: Demo reply automation completed: Demo reply automation completed {"accounts_checked":2,"daily_limit":8,"demo_mode":true,"next_check":"2025-09-08T23:39:43.425Z","replies_sent":2,"results":[{"account":"OpenAI","replies_sent":1,"status":"demo_processed"},{"account":"elonmusk","replies_sent":1,"status":"demo_processed"}],"service":"twitter-bot","timestamp":"2025-09-08T11:39:43.425Z","today_total_replies":0}
+[32minfo[39m: Demo reply check triggered: Demo reply automation completed {"accounts_checked":2,"daily_limit":8,"demo_mode":true,"next_check":"2025-09-08T23:39:43.425Z","replies_sent":2,"results":[{"account":"OpenAI","replies_sent":1,"status":"demo_processed"},{"account":"elonmusk","replies_sent":1,"status":"demo_processed"}],"service":"twitter-bot","timestamp":"2025-09-08T11:39:43.425Z","today_total_replies":0}
