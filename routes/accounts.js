@@ -308,4 +308,27 @@ router.post('/trigger-check', async (req, res) => {
   }
 });
 
+// ---- Manual Trigger Demo Reply Check (complete flow simulation) ----
+router.post('/trigger-demo-check', async (req, res) => {
+  try {
+    // Use demo service that simulates the complete flow
+    const replyAutomationServiceDemo = require('../services/ReplyAutomationServiceDemo');
+    const result = await replyAutomationServiceDemo.checkAndReplyToTargetAccounts();
+    
+    logger.info('Demo reply check triggered:', result);
+    res.json({
+      success: true,
+      message: 'Demo reply check completed successfully',
+      data: result
+    });
+
+  } catch (error) {
+    logger.error('Failed to trigger demo reply check:', error.message);
+    res.status(500).json({
+      success: false,
+      error: error.message
+    });
+  }
+});
+
 module.exports = router;
