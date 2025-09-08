@@ -250,59 +250,48 @@ class ReplyAutomationService {
         return [];
       }
 
-      // Get user's recent tweets with expanded data
+      logger.info(`Found user @${handle} with ID: ${user.data.id}`);
+
+      // Small delay to respect rate limits
+      await this.delay(1000);
+
+      // Get user's recent tweets with minimal data to avoid rate limits
       const tweets = await this.client.v2.userTimeline(user.data.id, {
-        max_results: count,
+        max_results: Math.min(count, 5), // Limit to avoid rate limit issues
         exclude: ['retweets', 'replies'], // Only get original tweets
-        'tweet.fields': ['created_at', 'public_metrics', 'context_annotations', 'attachments', 'entities'],
-        'media.fields': ['type', 'url', 'preview_image_url', 'alt_text'],
-        expansions: ['attachments.media_keys']
+        'tweet.fields': ['created_at', 'public_metrics']
       });
 
-      if (!tweets.data) {
+      if (!tweets.data || tweets.data.length === 0) {
         logger.info(`No tweets found for @${handle}`);
         return [];
       }
 
-      // Enhance tweets with media information
-      const enhancedTweets = tweets.data.map(tweet => {
-        let mediaInfo = null;
-        if (tweets.includes && tweets.includes.media && tweet.attachments) {
-          const tweetMedia = tweets.includes.media.find(media => 
-            tweet.attachments.media_keys.includes(media.media_key)
-          );
-          if (tweetMedia) {
-            mediaInfo = {
-              type: tweetMedia.type,
-              url: tweetMedia.url || tweetMedia.preview_image_url,
-              alt_text: tweetMedia.alt_text
-            };
-          }
-        }
-        
-        return {
-          ...tweet,
-          media: mediaInfo
-        };
-      });
+      // Return tweets with basic information
+      const enhancedTweets = tweets.data.map(tweet => ({
+        id: tweet.id,
+        text: tweet.text,
+        created_at: tweet.created_at,
+        public_metrics: tweet.public_metrics,
+        media: null // Simplified for now to avoid complexity
+      }));
 
       logger.info(`Fetched ${enhancedTweets.length} tweets for @${handle}`);
       return enhancedTweets;
 
     } catch (error) {
-      logger.error(`Failed to fetch tweets for @${handle}:`, error.message);
+      logger.error(`Failed to fetch tweets for @${handle}:`, error.message, error.code);
       
-      if (error.code === 401 && config.isDemoMode) {
-        // In demo mode, return mock tweets
-        return [
-          {
-            id: 'demo-tweet-1',
-            text: 'Excited about the latest developments in AI and machine learning! The future is here.',
-            created_at: new Date().toISOString(),
-            public_metrics: { like_count: 10, retweet_count: 5 },
-            media: null
-          }
-        ];
+      // Handle specific error cases
+      if (error.code === 429) {
+        logger.warn(`Rate limit hit for @${handle}, skipping for now`);
+        return [];
+      } else if (error.code === 401) {
+        logger.warn(`Authorization issue for @${handle}, check API permissions`);
+        return [];
+      } else if (error.code === 404) {
+        logger.warn(`User @${handle} not found or suspended`);
+        return [];
       }
       
       return [];
