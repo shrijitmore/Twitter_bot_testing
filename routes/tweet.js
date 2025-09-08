@@ -14,7 +14,7 @@ const demoService = require('../services/DemoService');
 let twitterService, aiService, databaseService, queueService;
 if (!config.isDemoMode) {
   twitterService = require('../services/TwitterService');
-  aiService = require('../services/AIService');
+  aiService = require('../services/EmergentAIService');
   databaseService = require('../services/DatabaseService');
   queueService = require('../services/QueueService');
 }
