@@ -832,7 +832,11 @@
 
     function displayBotPreferences(prefs) {
       document.getElementById('maxAccountsDisplay').textContent = prefs.max_accounts_per_cycle || '-';
-      document.getElementById('checkFrequencyDisplay').textContent = prefs.check_frequency_minutes || '-';
+      
+      // Convert minutes to hours for display
+      const frequencyHours = Math.round(prefs.check_frequency_minutes / 60) || '-';
+      document.getElementById('checkFrequencyDisplay').textContent = frequencyHours;
+      
       document.getElementById('dailyReplyLimitDisplay').textContent = prefs.daily_reply_limit || '-';
       
       const testingIndicator = document.getElementById('testingModeIndicator');
