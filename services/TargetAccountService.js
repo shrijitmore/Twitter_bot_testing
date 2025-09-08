@@ -269,14 +269,14 @@ class TargetAccountService {
   async getBotPreferences() {
     try {
       if (this.isDemoMode()) {
-        // Demo mode - return default preferences
+        // Demo mode - return realistic preferences
         return {
           id: 'demo-id',
-          max_accounts_per_cycle: 3,
+          max_accounts_per_cycle: 2,
           max_replies_per_tweet: 1,
-          check_frequency_minutes: 15,
-          is_testing_mode: true,
-          daily_reply_limit: 8,
+          check_frequency_minutes: 240, // 4 hours (2-3 times per day)
+          is_testing_mode: false,
+          daily_reply_limit: 5,
           created_at: new Date().toISOString(),
           updated_at: new Date().toISOString()
         };
