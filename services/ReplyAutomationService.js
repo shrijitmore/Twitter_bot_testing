@@ -2,7 +2,7 @@ const { TwitterApi } = require('twitter-api-v2');
 const config = require('../config');
 const logger = require('../utils/logger');
 const targetAccountService = require('./TargetAccountService');
-const aiService = require('./AIService');
+const aiService = require('./EmergentAIService');
 const twitterService = require('./TwitterService');
 const queueService = require('./QueueService');
 
