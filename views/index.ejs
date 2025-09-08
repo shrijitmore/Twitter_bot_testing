@@ -426,9 +426,12 @@
 
   <!-- Bot Preferences Modal -->
   <div id="preferencesModal" class="hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
-    <div class="bg-white rounded-lg p-6 w-full max-w-md">
+    <div class="bg-white rounded-lg p-6 w-full max-w-lg mx-4">
       <div class="flex justify-between items-center mb-4">
-        <h3 class="text-lg font-semibold text-gray-800">Bot Preferences</h3>
+        <h3 class="text-lg font-semibold text-gray-800 flex items-center">
+          <i class="fas fa-robot mr-2 text-indigo-600"></i>
+          Auto-Reply Bot Settings
+        </h3>
         <button onclick="closePreferencesModal()" class="text-gray-400 hover:text-gray-600">
           <i class="fas fa-times"></i>
         </button>
@@ -436,40 +439,58 @@
       
       <form id="preferencesForm" class="space-y-4">
         <div>
-          <label class="block text-sm font-medium text-gray-700 mb-1">Max Accounts per Cycle</label>
-          <input type="number" id="maxAccountsInput" min="1" max="10" 
+          <label class="block text-sm font-medium text-gray-700 mb-1">Accounts to Check per Cycle</label>
+          <input type="number" id="maxAccountsInput" min="1" max="5" 
                  class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500">
-          <p class="text-xs text-gray-500 mt-1">How many accounts to check in each cycle (1-10)</p>
+          <p class="text-xs text-gray-500 mt-1">
+            <i class="fas fa-info-circle mr-1"></i>
+            How many accounts to check in each cycle (1-5 recommended)
+          </p>
         </div>
         
         <div>
-          <label class="block text-sm font-medium text-gray-700 mb-1">Check Frequency (minutes)</label>
-          <input type="number" id="checkFrequencyInput" min="5" max="1440" 
-                 class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500">
-          <p class="text-xs text-gray-500 mt-1">How often to check for new tweets (5-1440 minutes)</p>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Check Frequency</label>
+          <select id="checkFrequencyInput" class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500">
+            <option value="120">Every 2 hours (12 times/day)</option>
+            <option value="180">Every 3 hours (8 times/day)</option>
+            <option value="240">Every 4 hours (6 times/day) - Recommended</option>
+            <option value="360">Every 6 hours (4 times/day)</option>
+            <option value="480">Every 8 hours (3 times/day)</option>
+            <option value="720">Every 12 hours (2 times/day)</option>
+          </select>
+          <p class="text-xs text-gray-500 mt-1">
+            <i class="fas fa-clock mr-1"></i>
+            2-3 times per day is recommended for natural engagement
+          </p>
         </div>
         
         <div>
           <label class="block text-sm font-medium text-gray-700 mb-1">Daily Reply Limit</label>
-          <input type="number" id="dailyReplyLimitInput" min="1" max="15" 
+          <input type="number" id="dailyReplyLimitInput" min="1" max="10" 
                  class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500">
-          <p class="text-xs text-gray-500 mt-1">Maximum replies per day (1-15, considering Twitter limits)</p>
+          <p class="text-xs text-gray-500 mt-1">
+            <i class="fas fa-shield-alt mr-1"></i>
+            Maximum replies per day (5-10 recommended to avoid appearing spammy)
+          </p>
         </div>
         
-        <div>
+        <div class="border-t pt-4">
           <label class="flex items-center">
             <input type="checkbox" id="testingModeInput" class="rounded border-gray-300 text-indigo-600 focus:ring-indigo-500">
-            <span class="ml-2 text-sm text-gray-700">Testing Mode</span>
+            <span class="ml-2 text-sm text-gray-700 font-medium">Enable Testing Mode</span>
           </label>
-          <p class="text-xs text-gray-500 mt-1">When enabled, bot will simulate replies without actually posting</p>
+          <p class="text-xs text-gray-500 mt-1 ml-6">
+            <i class="fas fa-flask mr-1"></i>
+            When enabled, bot will simulate replies without actually posting (safe for testing)
+          </p>
         </div>
         
-        <div class="flex justify-end space-x-3 pt-4">
-          <button type="button" onclick="closePreferencesModal()" class="px-4 py-2 text-gray-600 hover:text-gray-800">
+        <div class="flex justify-end space-x-3 pt-4 border-t">
+          <button type="button" onclick="closePreferencesModal()" class="px-4 py-2 text-gray-600 hover:text-gray-800 transition">
             Cancel
           </button>
-          <button type="submit" class="px-4 py-2 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg transition">
-            Save Settings
+          <button type="submit" class="px-6 py-2 bg-indigo-600 hover:bg-indigo-700 text-white rounded-lg transition">
+            <i class="fas fa-save mr-1"></i>Save Settings
           </button>
         </div>
       </form>
